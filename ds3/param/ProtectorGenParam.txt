@@ -1,0 +1,67 @@
+local ProtectorGenParam = {
+	[0] = { -- The Impossible -- ぬのきれ
+		["proParamId"] = 0,
+		["gemSlotType_0"] = 2147483648,
+		["gemGenId_0"] = -1,
+		["gemSlotType_1"] = 2147483648,
+		["gemGenId_1"] = -1,
+		["gemSlotType_2"] = 2147483648,
+		["gemGenId_2"] = -1,
+		["gemSlotType_3"] = 2147483648,
+		["gemGenId_3"] = -1,
+		["gemSlotType_4"] = 2147483648,
+		["gemGenId_4"] = -1
+	},
+	[770000] = { -- [Proto] Hunter _ head _ New joint -- 【プロト】ハンター_頭_新関節
+		["proParamId"] = 770000,
+		["gemSlotType_0"] = 2147484000,
+		["gemGenId_0"] = -1,
+		["gemSlotType_1"] = 2147484000,
+		["gemGenId_1"] = -1,
+		["gemSlotType_2"] = 2147484000,
+		["gemGenId_2"] = -1,
+		["gemSlotType_3"] = 2147484000,
+		["gemGenId_3"] = -1,
+		["gemSlotType_4"] = 2147484000,
+		["gemGenId_4"] = -1
+	},
+	[771000] = { -- [Proto] Hunter _ torso _ New Joint -- 【プロト】ハンター_胴_新関節
+		["proParamId"] = 771000,
+		["gemSlotType_0"] = 4,
+		["gemGenId_0"] = 3,
+		["gemSlotType_1"] = 2147484000,
+		["gemGenId_1"] = -1,
+		["gemSlotType_2"] = 2147484000,
+		["gemGenId_2"] = -1,
+		["gemSlotType_3"] = 2147484000,
+		["gemGenId_3"] = -1,
+		["gemSlotType_4"] = 2147484000,
+		["gemGenId_4"] = -1
+	},
+	[772000] = { -- [Proto] Hunter _ arms _ New Joints -- 【プロト】ハンター_腕_新関節
+		["proParamId"] = 772000,
+		["gemSlotType_0"] = 2147484000,
+		["gemGenId_0"] = -1,
+		["gemSlotType_1"] = 2147484000,
+		["gemGenId_1"] = -1,
+		["gemSlotType_2"] = 2147484000,
+		["gemGenId_2"] = -1,
+		["gemSlotType_3"] = 2147484000,
+		["gemGenId_3"] = -1,
+		["gemSlotType_4"] = 2147484000,
+		["gemGenId_4"] = -1
+	},
+	[773000] = { -- [Proto] Hunter _ leg _ New joint -- 【プロト】ハンター_脚_新関節
+		["proParamId"] = 773000,
+		["gemSlotType_0"] = 2147484000,
+		["gemGenId_0"] = -1,
+		["gemSlotType_1"] = 2147484000,
+		["gemGenId_1"] = -1,
+		["gemSlotType_2"] = 2147484000,
+		["gemGenId_2"] = -1,
+		["gemSlotType_3"] = 2147484000,
+		["gemGenId_3"] = -1,
+		["gemSlotType_4"] = 2147484000,
+		["gemGenId_4"] = -1
+	}
+}

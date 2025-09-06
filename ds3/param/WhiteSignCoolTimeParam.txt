@@ -1,0 +1,62 @@
+local WhiteSignCoolTimeParam = {
+	[1] = { -- 
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[2] = { -- 
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[3] = { -- 
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[4] = { -- 
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[5] = { -- 
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[6] = { -- 
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[7] = { -- 
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[8] = { -- 
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[9] = { -- 
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[10] = { -- 
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	}
+}

@@ -1,0 +1,218 @@
+local CultSettingParam = {
+	[0] = { -- Default -- デフォルト
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = -1,
+		["CultState2"] = -1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[10] = { -- Test -- テスト
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[100] = { -- For testing -- テスト用
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[101] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[102] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 2,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[103] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 3,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[104] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 4,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[105] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 5,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[106] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 6,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[107] = { -- 
+		["Distance"] = 1.5,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 7,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[108] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 8,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[109] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[110000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[121000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[124000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[128000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[134000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[135000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[137000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[139000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[141000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[144000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[223000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[317000] = { -- 
+		["Distance"] = 0.8,
+		["Angle"] = 90,
+		["EventFlagId"] = -1,
+		["Coefficient.1000"] = 0,
+		["CultState1"] = 0,
+		["CultState2"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

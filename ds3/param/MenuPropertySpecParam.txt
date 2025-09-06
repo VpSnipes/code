@@ -1,0 +1,1530 @@
+local MenuPropertySpecParam = {
+	[0] = { -- ---- -- ----
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 
+	},
+	[100] = { -- [Item common name] -- 【アイテム共通】 名前
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 名前
+	},
+	[101] = { -- [Item Common] Description -- 【アイテム共通】 説明
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 説明
+	},
+	[102] = { -- [Item common] Unchiku -- 【アイテム共通】 うんちく
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = うんちく
+	},
+	[103] = { -- [Items Common] weight -- 【アイテム共通】 重量
+		["CaptionTextId"] = 11351,
+		["IconId"] = 9003,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 重量
+	},
+	[110] = { -- [Item common] number of possession -- 【アイテム共通】 所持数
+		["CaptionTextId"] = 11004,
+		["IconId"] = 9007,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 所持数
+	},
+	[111] = { -- [Item Common] Possession number _ maximum value -- 【アイテム共通】 所持数_最大値
+		["CaptionTextId"] = 0,
+		["IconId"] = 9007,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 最大所持数
+	},
+	[112] = { -- Number of items in the warehouse -- 【アイテム共通】 倉庫所持数
+		["CaptionTextId"] = 11005,
+		["IconId"] = 9008,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 倉庫所持数
+	},
+	[113] = { -- [Item common] Warehouse possession number _ maximum value -- 【アイテム共通】 倉庫所持数_最大値
+		["CaptionTextId"] = 0,
+		["IconId"] = 9008,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 最大倉庫所持数
+	},
+	[120] = { -- [Items common] required Seoul -- 【アイテム共通】 必要ソウル
+		["CaptionTextId"] = 12000,
+		["IconId"] = 8002,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 必要ソウル
+	},
+	[121] = { -- [Items common] earning soul -- 【アイテム共通】 獲得ソウル
+		["CaptionTextId"] = 12010,
+		["IconId"] = 8038,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 獲得ソウル
+	},
+	[200] = { -- 
+		["CaptionTextId"] = 11360,
+		["IconId"] = 9033,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 90,
+		["AdhocCaption"] = 使用タイプ
+	},
+	[201] = { -- 
+		["CaptionTextId"] = 11310,
+		["IconId"] = 8009,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 筋力
+	},
+	[202] = { -- 
+		["CaptionTextId"] = 11311,
+		["IconId"] = 8010,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 技量
+	},
+	[203] = { -- 
+		["CaptionTextId"] = 11312,
+		["IconId"] = 8011,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 理力
+	},
+	[204] = { -- 
+		["CaptionTextId"] = 11313,
+		["IconId"] = 8012,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 信仰
+	},
+	[205] = { -- 
+		["CaptionTextId"] = 11041,
+		["IconId"] = 9005,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 消費MP
+	},
+	[300] = { -- Weapon type -- 【武器】 武器種別
+		["CaptionTextId"] = 11001,
+		["IconId"] = 9000,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 120,
+		["AdhocCaption"] = 武器種別
+	},
+	[301] = { -- Weapon: Attack attributes -- 【武器】 攻撃属性
+		["CaptionTextId"] = 11003,
+		["IconId"] = 9001,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 攻撃属性
+	},
+	[302] = { -- 【 Weapon 】 Arts name -- 【武器】 アーツ名
+		["CaptionTextId"] = 11006,
+		["IconId"] = 9031,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 戦技名
+	},
+	[310] = { -- [Weapon] Attack Force: Physics -- 【武器】 攻撃力：物理
+		["CaptionTextId"] = 11010,
+		["IconId"] = 9009,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理攻撃力
+	},
+	[311] = { -- [Weapon] Attack power: Magic -- 【武器】 攻撃力：魔法
+		["CaptionTextId"] = 11011,
+		["IconId"] = 9010,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 魔法攻撃力
+	},
+	[312] = { -- [Weapon] Attack force: Flame -- 【武器】 攻撃力：炎
+		["CaptionTextId"] = 11012,
+		["IconId"] = 9011,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 炎攻撃力
+	},
+	[313] = { -- [Weapon] Attack power: Thunder -- 【武器】 攻撃力：雷
+		["CaptionTextId"] = 11013,
+		["IconId"] = 9012,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 雷攻撃力
+	},
+	[314] = { -- [Weapon] Attack power: Darkness -- 【武器】 攻撃力：闇
+		["CaptionTextId"] = 11014,
+		["IconId"] = 9013,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 闇攻撃力
+	},
+	[315] = { -- [Weapon] Additional attack force: Physics -- 【武器】付加攻撃力：物理
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 1,
+		["AdhocCaption"] = 付加攻撃力：物理
+	},
+	[316] = { -- [Weapon] additional attack force: Magic -- 【武器】 付加攻撃力：魔法
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 1,
+		["AdhocCaption"] = 付加攻撃力：魔法
+	},
+	[317] = { -- [Weapon] Additional attack force: Flame -- 【武器】 付加攻撃力：炎
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 1,
+		["AdhocCaption"] = 付加攻撃力：炎
+	},
+	[318] = { -- [Weapon] Additional attack force: Thunder -- 【武器】 付加攻撃力：雷
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 1,
+		["AdhocCaption"] = 付加攻撃力：雷
+	},
+	[319] = { -- [Weapon] Additional attack force: Darkness -- 【武器】 付加攻撃力：闇
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 1,
+		["AdhocCaption"] = 付加攻撃力：闇
+	},
+	[320] = { -- Weapon Range -- 【武器】 射程距離
+		["CaptionTextId"] = 11032,
+		["IconId"] = 9016,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 射程距離
+	},
+	[321] = { -- [Weapon] Magic power correction -- 【武器】 魔法威力修正
+		["CaptionTextId"] = 11033,
+		["IconId"] = 9015,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 魔法威力修正
+	},
+	[322] = { -- 【 Weapon 】 Deadlier -- 【武器】 致命
+		["CaptionTextId"] = 11030,
+		["IconId"] = 9014,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 致命
+	},
+	[330] = { -- 【 Weapon 】 Special effects: Poison -- 【武器】 特殊効果：毒
+		["CaptionTextId"] = 11050,
+		["IconId"] = 8027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 毒効果
+	},
+	[331] = { -- 【 Weapon 】 Special effects: Bleeding -- 【武器】 特殊効果：出血
+		["CaptionTextId"] = 11051,
+		["IconId"] = 8026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 出血効果
+	},
+	[332] = { -- 【 Weapon 】 Special effects: Sacred -- 【武器】 特殊効果：神聖
+		["CaptionTextId"] = 11052,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 神聖効果
+	},
+	[333] = { -- 【 Weapon 】 Special effects: Voodoo -- 【武器】 特殊効果：邪教
+		["CaptionTextId"] = 11053,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 邪教効果
+	},
+	[334] = { -- 【 Weapon 】 Special effects: cold air -- 【武器】 特殊効果：冷気
+		["CaptionTextId"] = 11054,
+		["IconId"] = 8029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 冷気効果
+	},
+	[340] = { -- 【 weapon 】 Damage cut rate: physical -- 【武器】 ダメージカット率：物理
+		["CaptionTextId"] = 11020,
+		["IconId"] = 9017,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = カット率 物理
+	},
+	[341] = { -- [Weapon] damage cut rate: Magic -- 【武器】 ダメージカット率：魔法
+		["CaptionTextId"] = 11021,
+		["IconId"] = 9018,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = カット率 魔法
+	},
+	[342] = { -- 【 weapon 】 Damage cut rate: Flame -- 【武器】 ダメージカット率：炎
+		["CaptionTextId"] = 11022,
+		["IconId"] = 9019,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = カット率 炎
+	},
+	[343] = { -- 【 weapon 】 Damage cut rate: lightning -- 【武器】 ダメージカット率：雷
+		["CaptionTextId"] = 11023,
+		["IconId"] = 9020,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = カット率 雷
+	},
+	[344] = { -- [Weapon] Damage cut rate: darkness -- 【武器】 ダメージカット率：闇
+		["CaptionTextId"] = 11024,
+		["IconId"] = 9021,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = カット率 闇
+	},
+	[345] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 10,
+		["AdhocCaption"] = 付加カット率 物
+	},
+	[346] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 10,
+		["AdhocCaption"] = 付加カット率 魔
+	},
+	[347] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 10,
+		["AdhocCaption"] = 付加カット率 炎
+	},
+	[348] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 10,
+		["AdhocCaption"] = 付加カット率 雷
+	},
+	[349] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 10,
+		["AdhocCaption"] = 付加カット率 闇
+	},
+	[350] = { -- Weapon: Ability to receive -- 【武器】 受け能力
+		["CaptionTextId"] = 11031,
+		["IconId"] = 9022,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 受け能力
+	},
+	[351] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 1,
+		["AdhocCaption"] = 付加受け能力
+	},
+	[360] = { -- [Weapon] Required ability value: Muscular strength -- 【武器】 必要能力値：筋力
+		["CaptionTextId"] = 11300,
+		["IconId"] = 8009,
+		["RequiredPropertyId"] = 10103,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 必要能力値 筋力
+	},
+	[361] = { -- [Weapon] Required ability value: workmanship -- 【武器】 必要能力値：技量
+		["CaptionTextId"] = 11301,
+		["IconId"] = 8010,
+		["RequiredPropertyId"] = 10104,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 必要能力値 技量
+	},
+	[362] = { -- [Weapon] Required ability value: Power -- 【武器】 必要能力値：理力
+		["CaptionTextId"] = 11302,
+		["IconId"] = 8011,
+		["RequiredPropertyId"] = 10106,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 必要能力値 理力
+	},
+	[363] = { -- [Weapon] Required ability value: Faith -- 【武器】 必要能力値：信仰
+		["CaptionTextId"] = 11303,
+		["IconId"] = 8012,
+		["RequiredPropertyId"] = 10107,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 必要能力値 信仰
+	},
+	[365] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 能力解放値 筋力
+	},
+	[366] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 能力解放値 技量
+	},
+	[367] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 能力解放値 理力
+	},
+	[368] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 能力解放値 信仰
+	},
+	[370] = { -- 【 Weapon 】 Ability Correction: Muscular strength -- 【武器】 能力補正：筋力
+		["CaptionTextId"] = 11310,
+		["IconId"] = 8009,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 筋力
+	},
+	[371] = { -- [Weapon] Capacity correction: workmanship -- 【武器】 能力補正：技量
+		["CaptionTextId"] = 11311,
+		["IconId"] = 8010,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 技量
+	},
+	[372] = { -- 【 Weapon 】 Ability Correction: Power -- 【武器】 能力補正：理力
+		["CaptionTextId"] = 11312,
+		["IconId"] = 8011,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 理力
+	},
+	[373] = { -- 【 weapons 】 Ability Correction: Faith -- 【武器】 能力補正：信仰
+		["CaptionTextId"] = 11313,
+		["IconId"] = 8012,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 100,
+		["AdhocCaption"] = 能力補正 信仰
+	},
+	[380] = { -- Current value of weapon endurance -- 【武器】 耐久度 現在値
+		["CaptionTextId"] = 11350,
+		["IconId"] = 9002,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 耐久度
+	},
+	[381] = { -- Weapon: Maximum Endurance -- 【武器】 耐久度 最大値
+		["CaptionTextId"] = 11350,
+		["IconId"] = 9002,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 耐久度
+	},
+	[390] = { -- 【 Weapon 】 Consumption Arts point: L1 -- 【武器】 消費アーツポイント：L1
+		["CaptionTextId"] = 11034,
+		["IconId"] = 9032,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 消費AP：L1
+	},
+	[391] = { -- 【 Weapon 】 Consumption Arts point: L2 -- 【武器】 消費アーツポイント：L2
+		["CaptionTextId"] = 11034,
+		["IconId"] = 9032,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 消費MP：L2
+	},
+	[392] = { -- 【 Weapon 】 Consumption Arts point: R1 -- 【武器】 消費アーツポイント：R1
+		["CaptionTextId"] = 11034,
+		["IconId"] = 9032,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 消費MP：R1
+	},
+	[393] = { -- [Weapon] Consumption arts point: R2 -- 【武器】 消費アーツポイント：R2
+		["CaptionTextId"] = 11034,
+		["IconId"] = 9032,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 消費MP：R2
+	},
+	[400] = { -- [Armor] Defense Force: Physical -- 【防具】 防御力：物理
+		["CaptionTextId"] = 10530,
+		["IconId"] = 8030,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力
+	},
+	[401] = { -- [Armor] defensive force: physical versus blow -- 【防具】 防御力：物理 対打撃
+		["CaptionTextId"] = 10531,
+		["IconId"] = 8031,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力 打撃
+	},
+	[402] = { -- [Armor] Defense Force: Physics vs slashing -- 【防具】 防御力：物理 対斬撃
+		["CaptionTextId"] = 10532,
+		["IconId"] = 8032,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力 斬撃
+	},
+	[403] = { -- [Armor] Defense Force: physical versus biting -- 【防具】 防御力：物理 対刺突
+		["CaptionTextId"] = 10533,
+		["IconId"] = 8033,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力 刺突
+	},
+	[404] = { -- [Armor] Defense Force: Magic -- 【防具】 防御力：魔法
+		["CaptionTextId"] = 10534,
+		["IconId"] = 8034,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 魔法防御力
+	},
+	[405] = { -- [Armor] Defense Force: Flame -- 【防具】 防御力：炎
+		["CaptionTextId"] = 10535,
+		["IconId"] = 8035,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 炎防御力
+	},
+	[406] = { -- [Armor] Defense Force: Thunder -- 【防具】 防御力：雷
+		["CaptionTextId"] = 10536,
+		["IconId"] = 8036,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 雷防御力
+	},
+	[410] = { -- [Armor] Strength degree -- 【防具】 強靭度
+		["CaptionTextId"] = 11200,
+		["IconId"] = 8017,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 11,
+		["AdhocCaption"] = 強靭度
+	},
+	[411] = { -- [Armor] Resistant: poison -- 【防具】 耐性：毒
+		["CaptionTextId"] = 11190,
+		["IconId"] = 8027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 毒耐性
+	},
+	[412] = { -- [Armor] Resistant: bleeding -- 【防具】 耐性：出血
+		["CaptionTextId"] = 11191,
+		["IconId"] = 8026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 出血耐性
+	},
+	[413] = { -- [Armor] Resistant: curse -- 【防具】 耐性：呪い
+		["CaptionTextId"] = 11192,
+		["IconId"] = 8028,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 呪い耐性
+	},
+	[414] = { -- [Armor] Resistant: cold air -- 【防具】 耐性：冷気
+		["CaptionTextId"] = 11193,
+		["IconId"] = 8029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 冷気耐性
+	},
+	[415] = { -- 
+		["CaptionTextId"] = 11200,
+		["IconId"] = 8017,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 新強靭度
+	},
+	[420] = { -- [Armor] Endurance Current Value -- 【防具】 耐久度 現在値
+		["CaptionTextId"] = 11350,
+		["IconId"] = 9002,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 耐久度
+	},
+	[421] = { -- [Armor] Endurance maximum -- 【防具】 耐久度 最大値
+		["CaptionTextId"] = 11350,
+		["IconId"] = 9002,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 耐久度
+	},
+	[430] = { -- [Armor] damage Cut: physical -- 【防具】 ダメージカット：物理
+		["CaptionTextId"] = 11180,
+		["IconId"] = 9023,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 物理カット率
+	},
+	[431] = { -- [Armor] damage cut: physical versus blow -- 【防具】 ダメージカット：物理 対打撃
+		["CaptionTextId"] = 11181,
+		["IconId"] = 9024,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 打撃カット率
+	},
+	[432] = { -- [Armor] damage Cut: physics vs. slashing -- 【防具】 ダメージカット：物理 対斬撃
+		["CaptionTextId"] = 11182,
+		["IconId"] = 9025,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 斬撃カット率
+	},
+	[433] = { -- [Armor] damage cut: physical versus biting -- 【防具】 ダメージカット：物理 対刺突
+		["CaptionTextId"] = 11183,
+		["IconId"] = 9026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 刺突カット率
+	},
+	[434] = { -- [Armor] damage Cut: Magic -- 【防具】 ダメージカット：魔法
+		["CaptionTextId"] = 11184,
+		["IconId"] = 9027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 魔法カット率
+	},
+	[435] = { -- [Armor] damage Cut: Flame -- 【防具】 ダメージカット：炎
+		["CaptionTextId"] = 11185,
+		["IconId"] = 9028,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 炎カット率
+	},
+	[436] = { -- [Armor] damage Cut: Thunder -- 【防具】 ダメージカット：雷
+		["CaptionTextId"] = 11186,
+		["IconId"] = 9029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 雷カット率
+	},
+	[437] = { -- [Armor] damage Cut: Darkness -- 【防具】 ダメージカット：闇
+		["CaptionTextId"] = 11187,
+		["IconId"] = 9030,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 20,
+		["AdhocCaption"] = 闇カット率
+	},
+	[500] = { -- Spell type -- 【スペル】 スペル種別
+		["CaptionTextId"] = 11002,
+		["IconId"] = 9004,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = スペル種別
+	},
+	[501] = { -- Spell Attack attribute -- 【スペル】 攻撃属性
+		["CaptionTextId"] = 11003,
+		["IconId"] = 9001,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 攻撃属性
+	},
+	[502] = { -- [Spell] Number of slots used -- 【スペル】 使用スロット数
+		["CaptionTextId"] = 11040,
+		["IconId"] = 9006,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 使用スロット数
+	},
+	[503] = { -- [spell] number of times used -- 【スペル】 使用回数
+		["CaptionTextId"] = 11031,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 使用回数
+	},
+	[504] = { -- [Spell] Required ability value Force -- 【スペル】 必要能力値 理力
+		["CaptionTextId"] = 11302,
+		["IconId"] = 8011,
+		["RequiredPropertyId"] = 10106,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 必要能力値 理力
+	},
+	[505] = { -- [Spell] Required Ability value Faith -- 【スペル】 必要能力値 信仰
+		["CaptionTextId"] = 11303,
+		["IconId"] = 8012,
+		["RequiredPropertyId"] = 10107,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 必要能力値 信仰
+	},
+	[520] = { -- 【 spell 】 Consumption MP -- 【スペル】 消費MP
+		["CaptionTextId"] = 11041,
+		["IconId"] = 9005,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 消費MP
+	},
+	[600] = { -- Arrow: Weapon type -- 【矢】 武器種別
+		["CaptionTextId"] = 11001,
+		["IconId"] = 9000,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 120,
+		["AdhocCaption"] = 武器種別
+	},
+	[601] = { -- [Arrow] Attack attribute -- 【矢】 攻撃属性
+		["CaptionTextId"] = 11003,
+		["IconId"] = 9001,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 攻撃属性
+	},
+	[610] = { -- [Arrow] Attack Force: Physics -- 【矢】 攻撃力：物理
+		["CaptionTextId"] = 11010,
+		["IconId"] = 9009,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理攻撃力
+	},
+	[611] = { -- [Arrow] Attack Force: Magic -- 【矢】 攻撃力：魔法
+		["CaptionTextId"] = 11011,
+		["IconId"] = 9010,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 魔法攻撃力
+	},
+	[612] = { -- [Arrow] Attack Force: Flame -- 【矢】 攻撃力：炎
+		["CaptionTextId"] = 11012,
+		["IconId"] = 9011,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 炎攻撃力
+	},
+	[613] = { -- [Arrow] Attack Force: Thunder -- 【矢】 攻撃力：雷
+		["CaptionTextId"] = 11013,
+		["IconId"] = 9012,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 雷攻撃力
+	},
+	[614] = { -- 【 Arrow 】 Deadlier -- 【矢】 致命
+		["CaptionTextId"] = 11030,
+		["IconId"] = 9014,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 致命
+	},
+	[615] = { -- [Arrow] attack power: Darkness -- 【矢】 攻撃力：闇
+		["CaptionTextId"] = 11014,
+		["IconId"] = 9013,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 闇攻撃力
+	},
+	[620] = { -- 【 Arrow 】 Special Effect: Poison -- 【矢】 特殊効果：毒
+		["CaptionTextId"] = 11050,
+		["IconId"] = 8027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 毒効果
+	},
+	[621] = { -- 【 Arrow 】 Special effects: Bleeding -- 【矢】 特殊効果：出血
+		["CaptionTextId"] = 11051,
+		["IconId"] = 8026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 出血効果
+	},
+	[622] = { -- 【 Arrow 】 Special effects: Sacred -- 【矢】 特殊効果：神聖
+		["CaptionTextId"] = 11052,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 神聖効果
+	},
+	[623] = { -- 【 Arrow 】 Special Effect: Voodoo -- 【矢】 特殊効果：邪教
+		["CaptionTextId"] = 11053,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 邪教効果
+	},
+	[624] = { -- 【 Arrow 】 Special Effect: cold air -- 【矢】 特殊効果：冷気
+		["CaptionTextId"] = 11054,
+		["IconId"] = 8029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 冷気効果
+	},
+	[10000] = { -- PC Basic Name -- 【PC基本】 名前
+		["CaptionTextId"] = 10100,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 名前
+	},
+	[10001] = { -- [PC Basic] Sex -- 【PC基本】 性別
+		["CaptionTextId"] = 10101,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 性別
+	},
+	[10002] = { -- [Basic PC] Feature -- 【PC基本】 素性
+		["CaptionTextId"] = 10102,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 素性
+	},
+	[10003] = { -- [PC Basic] Gift -- 【PC基本】 贈り物
+		["CaptionTextId"] = 10103,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 贈り物
+	},
+	[10004] = { -- [Basic PC] Body type -- 【PC基本】 体型
+		["CaptionTextId"] = 10104,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 体型
+	},
+	[10005] = { -- [PC Basic] Face -- 【PC基本】 顔
+		["CaptionTextId"] = 10105,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 顔
+	},
+	[10006] = { -- [PC Basic] Hairstyle -- 【PC基本】 髪型
+		["CaptionTextId"] = 10106,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 髪型
+	},
+	[10007] = { -- [Basic PC] hair and pupil color -- 【PC基本】 髪と瞳の色
+		["CaptionTextId"] = 10107,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 髪と瞳の色
+	},
+	[10008] = { -- Basic PC Level -- 【PC基本】 レベル
+		["CaptionTextId"] = 10200,
+		["IconId"] = 8000,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = レベル
+	},
+	[10009] = { -- [PC Basic] Possession Soul -- 【PC基本】 所持ソウル
+		["CaptionTextId"] = 10201,
+		["IconId"] = 8001,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 所持ソウル
+	},
+	[10010] = { -- [PC Basic] required Seoul -- 【PC基本】 必要ソウル
+		["CaptionTextId"] = 10202,
+		["IconId"] = 8002,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 2,
+		["AdhocCaption"] = 必要ソウル
+	},
+	[10011] = { -- Basic PC Pledge -- 【PC基本】 誓約
+		["CaptionTextId"] = 10300,
+		["IconId"] = 8039,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 110,
+		["AdhocCaption"] = 誓約
+	},
+	[10012] = { -- [Basic PC] age group -- 【PC基本】 年齢層
+		["CaptionTextId"] = 10301,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 0,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 年齢層
+	},
+	[10013] = { -- [PC basic] dead degree -- 【PC基本】 亡者度
+		["CaptionTextId"] = 10203,
+		["IconId"] = 8003,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 亡者度
+	},
+	[10100] = { -- [PC1 next] life force -- 【PC１次】 生命力
+		["CaptionTextId"] = 10400,
+		["IconId"] = 8004,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 生命力
+	},
+	[10101] = { -- [PC1 Next] Endurance -- 【PC１次】 持久力
+		["CaptionTextId"] = 10401,
+		["IconId"] = 8005,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 持久力
+	},
+	[10102] = { -- [PC1 Next] Memory -- 【PC１次】 記憶力
+		["CaptionTextId"] = 10402,
+		["IconId"] = 8006,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 記憶力
+	},
+	[10103] = { -- [PC1 next] muscular strength -- 【PC１次】 筋力
+		["CaptionTextId"] = 10403,
+		["IconId"] = 8009,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 筋力
+	},
+	[10104] = { -- [PC1 Next] Workmanship -- 【PC１次】 技量
+		["CaptionTextId"] = 10404,
+		["IconId"] = 8010,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 技量
+	},
+	[10105] = { -- [PC1 next] Physical fitness -- 【PC１次】 体力
+		["CaptionTextId"] = 10405,
+		["IconId"] = 8007,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 体力
+	},
+	[10106] = { -- [PC1 next] power of science -- 【PC１次】 理力
+		["CaptionTextId"] = 10406,
+		["IconId"] = 8011,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 理力
+	},
+	[10107] = { -- [PC1 Next] Faith -- 【PC１次】 信仰
+		["CaptionTextId"] = 10407,
+		["IconId"] = 8012,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 信仰
+	},
+	[10108] = { -- [PC1 next] human nature -- 【PC１次】 人間性
+		["CaptionTextId"] = 10408,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 人間性
+	},
+	[10109] = { -- [PC1 Next] Luck -- 【PC１次】 運
+		["CaptionTextId"] = 10409,
+		["IconId"] = 8008,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 運
+	},
+	[10200] = { -- [PC2 Next] HP Current Value -- 【PC２次】 HP 現在値
+		["CaptionTextId"] = 10500,
+		["IconId"] = 8013,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = HP
+	},
+	[10201] = { -- [PC2 Next] HP Max Value -- 【PC２次】 HP 最大値
+		["CaptionTextId"] = 10500,
+		["IconId"] = 8013,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = HP
+	},
+	[10202] = { -- [PC2 Next] MP Current Value -- 【PC２次】 MP 現在値
+		["CaptionTextId"] = 10501,
+		["IconId"] = 8014,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = MP
+	},
+	[10203] = { -- [PC2 Next] MP Max Value -- 【PC２次】 MP 最大値
+		["CaptionTextId"] = 10501,
+		["IconId"] = 8014,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = MP
+	},
+	[10204] = { -- [PC2 Next] Stamina -- 【PC２次】 スタミナ
+		["CaptionTextId"] = 10502,
+		["IconId"] = 8015,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = スタミナ
+	},
+	[10205] = { -- [PC2 next] equipment weight current value -- 【PC２次】 装備重量 現在値
+		["CaptionTextId"] = 10510,
+		["IconId"] = 8016,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 装備重量
+	},
+	[10206] = { -- [PC2 Next] equipment weight maximum -- 【PC２次】 装備重量 最大値
+		["CaptionTextId"] = 10510,
+		["IconId"] = 8016,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 装備重量
+	},
+	[10207] = { -- [PC2 Next] Right weapon 1 attack force -- 【PC２次】 右武器１　攻撃力
+		["CaptionTextId"] = 10520,
+		["IconId"] = 8020,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 右武器１　攻撃力
+	},
+	[10208] = { -- [PC2 Next] Right Weapon 2 attack force -- 【PC２次】 右武器２　攻撃力
+		["CaptionTextId"] = 10521,
+		["IconId"] = 8021,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 右武器２　攻撃力
+	},
+	[10209] = { -- [PC2 Next] Right Weapon 3 attack force -- 【PC２次】 右武器３　攻撃力
+		["CaptionTextId"] = 10522,
+		["IconId"] = 8022,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 右武器３　攻撃力
+	},
+	[10210] = { -- [PC2 next] left Weapon 1 attack force -- 【PC２次】 左武器１　攻撃力
+		["CaptionTextId"] = 10523,
+		["IconId"] = 8023,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 左武器１　攻撃力
+	},
+	[10211] = { -- [PC2 next] left Weapon 2 attack force -- 【PC２次】 左武器２　攻撃力
+		["CaptionTextId"] = 10524,
+		["IconId"] = 8024,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 左武器２　攻撃力
+	},
+	[10212] = { -- [PC2 next] left Weapon 3 attack force -- 【PC２次】 左武器３　攻撃力
+		["CaptionTextId"] = 10525,
+		["IconId"] = 8025,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 左武器３　攻撃力
+	},
+	[10213] = { -- [PC2 next] Defense Force: Physical -- 【PC２次】 防御力：物理
+		["CaptionTextId"] = 10530,
+		["IconId"] = 9023,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力
+	},
+	[10214] = { -- [PC2] defensive force: physical versus blow -- 【PC２次】 防御力：物理 対打撃
+		["CaptionTextId"] = 10531,
+		["IconId"] = 9024,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力 打撃
+	},
+	[10215] = { -- [PC2] Defense Force: Physics vs. slashing -- 【PC２次】 防御力：物理 対斬撃
+		["CaptionTextId"] = 10532,
+		["IconId"] = 9025,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力 斬撃
+	},
+	[10216] = { -- [PC2] Defense Force: Physical vs. piercing -- 【PC２次】 防御力：物理 対刺突
+		["CaptionTextId"] = 10533,
+		["IconId"] = 9026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 物理防御力 刺突
+	},
+	[10217] = { -- [PC2 next] Defense Force: Magic -- 【PC２次】 防御力：魔法
+		["CaptionTextId"] = 10534,
+		["IconId"] = 9027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 魔法防御力
+	},
+	[10218] = { -- [PC2] Defense Force: Flame -- 【PC２次】 防御力：炎
+		["CaptionTextId"] = 10535,
+		["IconId"] = 9028,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 炎防御力
+	},
+	[10219] = { -- [PC2] Defense Force: Thunder -- 【PC２次】 防御力：雷
+		["CaptionTextId"] = 10536,
+		["IconId"] = 9029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 雷防御力
+	},
+	[10220] = { -- [PC2] Resistant: Poison -- 【PC２次】 耐性：毒
+		["CaptionTextId"] = 10540,
+		["IconId"] = 8027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 毒耐性
+	},
+	[10221] = { -- [PC2] Resistant: bleeding -- 【PC２次】 耐性：出血
+		["CaptionTextId"] = 10541,
+		["IconId"] = 8026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 出血耐性
+	},
+	[10222] = { -- [PC2] Resistance: Curse -- 【PC２次】 耐性：呪い
+		["CaptionTextId"] = 10542,
+		["IconId"] = 8028,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 呪い耐性
+	},
+	[10223] = { -- [PC2 next] strong degree -- 【PC２次】 強靭度
+		["CaptionTextId"] = 11200,
+		["IconId"] = 8017,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 11,
+		["AdhocCaption"] = 強靭度
+	},
+	[10224] = { -- [PC2] Number of memory slots -- 【PC２次】 記憶スロット数
+		["CaptionTextId"] = 10561,
+		["IconId"] = 8018,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 記憶スロット数
+	},
+	[10225] = { -- [PC2 Next] Item discovery Power -- 【PC２次】 アイテム発見力
+		["CaptionTextId"] = 10562,
+		["IconId"] = 8019,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = アイテム発見力
+	},
+	[10226] = { -- 
+		["CaptionTextId"] = 10511,
+		["IconId"] = 8040,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 荷重割合
+	},
+	[10227] = { -- 
+		["CaptionTextId"] = 11200,
+		["IconId"] = 8017,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 21,
+		["AdhocCaption"] = 新強靭度
+	},
+	[10242] = { -- [PC2 next] armor damage cut: physical -- 【PC２次】 防具ダメージカット：物理
+		["CaptionTextId"] = 11180,
+		["IconId"] = 9023,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = カット 物理
+	},
+	[10243] = { -- [PC2 next] Armor damage Cut: Magic -- 【PC２次】 防具ダメージカット：魔法
+		["CaptionTextId"] = 11184,
+		["IconId"] = 9027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = カット 魔法
+	},
+	[10244] = { -- [PC2 next] armor damage cut: Flame -- 【PC２次】 防具ダメージカット：炎
+		["CaptionTextId"] = 11205,
+		["IconId"] = 9028,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = カット 炎
+	},
+	[10245] = { -- [PC2 next] Armor damage Cut: Thunder -- 【PC２次】 防具ダメージカット：雷
+		["CaptionTextId"] = 11206,
+		["IconId"] = 9029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = カット 雷
+	},
+	[10258] = { -- [PC2 next] Dark Defense Force -- 【PC２次】 闇防御力
+		["CaptionTextId"] = 10537,
+		["IconId"] = 9030,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 闇防御力
+	},
+	[10259] = { -- [PC2 next] armor damage cut: physical versus blow -- 【PC２次】 防具ダメージカット：物理 対打撃
+		["CaptionTextId"] = 11201,
+		["IconId"] = 9024,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = 対打撃
+	},
+	[10260] = { -- [PC2 next] Armor damage cut: Physics vs slashing -- 【PC２次】 防具ダメージカット：物理 対斬撃
+		["CaptionTextId"] = 11202,
+		["IconId"] = 9025,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = 対斬撃
+	},
+	[10261] = { -- [PC2 next] armor damage cut: physical vs. piercing -- 【PC２次】 防具ダメージカット：物理 対刺突
+		["CaptionTextId"] = 11203,
+		["IconId"] = 9026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = 対刺突
+	},
+	[10262] = { -- [PC2 next] Armor damage Cut: Darkness -- 【PC２次】 防具ダメージカット：闇
+		["CaptionTextId"] = 11207,
+		["IconId"] = 9030,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 2,
+		["RequiredPropertyFormatId"] = 22,
+		["AdhocCaption"] = カット 闇
+	},
+	[10263] = { -- [PC2 Next] Resistance: cold air -- 【PC２次】 耐性：冷気
+		["CaptionTextId"] = 10543,
+		["IconId"] = 8029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 冷気耐性
+	},
+	[10264] = { -- [PC2] Armor resistance: bleeding -- 【PC２次】 防具耐性：出血
+		["CaptionTextId"] = 10541,
+		["IconId"] = 8026,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 防具耐性：出血
+	},
+	[10265] = { -- [PC2] Armor Resistant: Poison -- 【PC２次】 防具耐性：毒
+		["CaptionTextId"] = 10540,
+		["IconId"] = 8027,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 防具耐性：毒
+	},
+	[10266] = { -- [PC2 Next] armor resistant: cold air -- 【PC２次】 防具耐性：冷気
+		["CaptionTextId"] = 10543,
+		["IconId"] = 8029,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 防具耐性：冷気
+	},
+	[10267] = { -- 
+		["CaptionTextId"] = 10542,
+		["IconId"] = 8028,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 防具耐性：呪い
+	},
+	[10270] = { -- 【 PC2 Next 】 Arts point: Muscular strength Current value -- 【PC２次】 アーツポイント：筋力 現在値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：筋力
+	},
+	[10271] = { -- 【 PC2 Next 】 Arts point: Skill present Value -- 【PC２次】 アーツポイント：技量 現在値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：技量
+	},
+	[10272] = { -- 【 PC2 Next 】 Arts point: Magic present Value -- 【PC２次】 アーツポイント：魔法 現在値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：魔法
+	},
+	[10273] = { -- 【 PC2 Next 】 Arts point: Miracle present Value -- 【PC２次】 アーツポイント：奇跡 現在値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：奇跡
+	},
+	[10280] = { -- 【 PC2 Next 】 Arts point: Maximum muscle value -- 【PC２次】 アーツポイント：筋力 最大値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：筋力最大値
+	},
+	[10281] = { -- 【 PC2 Next 】 Arts point: Maximum skill level -- 【PC２次】 アーツポイント：技量 最大値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：技量最大値
+	},
+	[10282] = { -- 【 PC2 Next 】 Arts point: Magic Max -- 【PC２次】 アーツポイント：魔法 最大値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：魔法最大値
+	},
+	[10283] = { -- 【 PC2 Next 】 Arts point: Miracle Maximum -- 【PC２次】 アーツポイント：奇跡 最大値
+		["CaptionTextId"] = 11034,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 戦技：奇跡最大値
+	},
+	[20300] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 攻撃力 合計
+	},
+	[20301] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = カット率 合計
+	},
+	[20302] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 効果別
+	},
+	[20400] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = カット率 合計
+	},
+	[20401] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 耐性 合計
+	},
+	[20600] = { -- 
+		["CaptionTextId"] = 0,
+		["IconId"] = -1,
+		["RequiredPropertyId"] = 0,
+		["CompareType"] = 1,
+		["RequiredPropertyFormatId"] = 0,
+		["AdhocCaption"] = 攻撃力 合計
+	}
+}

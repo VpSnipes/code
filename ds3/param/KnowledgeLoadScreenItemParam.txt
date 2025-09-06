@@ -1,0 +1,1052 @@
+local KnowledgeLoadScreenItemParam = {
+	[0] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 1000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 1020000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[2] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 1070000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[3] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 1090000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[4] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 2010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[5] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 2020000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[6] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 2030000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[7] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 6000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[8] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 6020000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[9] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 6040000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 6050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[11] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 4030000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[12] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 4040000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[13] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 4050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[14] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 5000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[15] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 5010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[16] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 5050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[17] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 3020000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[18] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 3000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[19] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 7000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[20] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 7010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[21] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 7080000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[22] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 7050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[23] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 7120000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[24] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 16050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[25] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[26] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[27] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8020000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[28] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8110000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[29] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8060000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[30] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8250000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[31] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 8170000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[32] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 9000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[33] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 9010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[34] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 9200000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[35] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 9130000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[36] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 10000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[37] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 10010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[38] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 10030000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[39] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 10090000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[40] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 12000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[41] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 12050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[42] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 11010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[43] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 16000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[44] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 16100000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[45] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 14010000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[46] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 14060000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[47] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 14150000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[48] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13600000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[49] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 14040000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[50] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13060000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[51] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13170000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[52] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13160000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[53] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13220000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[54] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13240000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[55] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13050000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[56] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 13400000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[57] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[58] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20180000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[59] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20210000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[60] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20220000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[61] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20230000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[62] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20070000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[63] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 21170000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[64] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 21190000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[65] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 20120000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[66] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 22100000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[67] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 22120000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[68] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 22130000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[69] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 23000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[70] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 58000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[71] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 58001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[72] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 58002000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[73] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 58003000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[74] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[75] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[76] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19002000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[77] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19003000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[78] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 23000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[79] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 23001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[80] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 88000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[81] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 88001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[82] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 88002000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[83] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 88003000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[84] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 73000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[85] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 73001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[86] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 73002000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[87] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 73003000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[88] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 70000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[89] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 70001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[90] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 70002000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[91] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 70003000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[92] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19500000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[93] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19501000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[94] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19502000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[95] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 19503000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[96] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 22000000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[97] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 22001000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[98] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 22002000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[99] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 22003000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[100] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 24500000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[101] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 24501000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[102] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 24502000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[103] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 24503000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[104] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 76501000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[105] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 76502000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[106] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 26500000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[107] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 57500000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[108] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 47500000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[109] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 61500000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[110] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 61501000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[111] = { -- 
+		["LoadscreenCategoryId"] = 268435456,
+		["KnowledgeId"] = 61503000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[112] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[113] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20060,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[114] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20110,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[115] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20160,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[116] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20170,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[117] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20210,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[118] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20230,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[119] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20241,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[120] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20250,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[121] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20280,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[122] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20310,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[123] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20400,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[124] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20830,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[125] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20480,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[126] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20490,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[127] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20540,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[128] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20560,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[129] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 20670,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[130] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 10040,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[131] = { -- 
+		["LoadscreenCategoryId"] = 536870912,
+		["KnowledgeId"] = 10060,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[132] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 151,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[133] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 191,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[134] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 260,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[135] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 261,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[136] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 270,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[137] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 271,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[138] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 276,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[139] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 240,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[140] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 500,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[141] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 292,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[142] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 300,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[143] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 310,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[144] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 293,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[145] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 296,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[146] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 294,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[147] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 377,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[148] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 460,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[149] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 452,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[150] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 336,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[151] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 330,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[152] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 340,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[153] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 371,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[154] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 350,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[155] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 117,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[156] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 370,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[157] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 455,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[158] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 280,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[159] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 520,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[160] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 100,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[161] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 400,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[162] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2009,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[163] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2010,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[164] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2013,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[165] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2102,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[166] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2103,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[167] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2107,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[168] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2119,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[169] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2127,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[170] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2132,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[171] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2135,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[172] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2141,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[173] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2143,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[174] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1300000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[175] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1301000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[176] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1303000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[177] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1308000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[178] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1310000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[179] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1350000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[180] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1354000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[181] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1355000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[182] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1374000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[183] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 1375000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[184] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2400000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[185] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2402000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[186] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2420000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[187] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2431000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[188] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2435000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[189] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2453000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[190] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 2640000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[191] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3490000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[192] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3501000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[193] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3508000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[194] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3521000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[195] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3530000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[196] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3540000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[197] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3550000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[198] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3554000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[199] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3581000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[200] = { -- 
+		["LoadscreenCategoryId"] = 1073741824,
+		["KnowledgeId"] = 3780000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[201] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 400000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[202] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 400100,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[203] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 400200,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[204] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 400500,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[205] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 402000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[206] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 402300,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[207] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 404000,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[208] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 404100,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[209] = { -- 
+		["LoadscreenCategoryId"] = 0,
+		["KnowledgeId"] = 404600,
+		["pad1"] = "[0|0|0|0|0|0|0|0]"
+	}
+}

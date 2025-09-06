@@ -1,0 +1,67 @@
+local WeaponGenParam = {
+	[0] = { -- Fushikure. -- ふしくれたえだ
+		["wepParamId"] = 0,
+		["gemSlotType_0"] = -2147483648,
+		["gemGenId0"] = -1,
+		["gemSlotType_1"] = -2147483648,
+		["gemGenId1"] = -1,
+		["gemSlotType_2"] = -2147483648,
+		["gemGenId2"] = -1,
+		["gemSlotType_3"] = -2147483648,
+		["gemGenId3"] = -1,
+		["gemSlotType_4"] = -2147483648,
+		["gemGenId4"] = -1
+	},
+	[90000] = { -- [Prototyping] Torches -- 【プロト用】松明
+		["wepParamId"] = 90000,
+		["gemSlotType_0"] = -2147483296,
+		["gemGenId0"] = -1,
+		["gemSlotType_1"] = -2147483296,
+		["gemGenId1"] = -1,
+		["gemSlotType_2"] = -2147483296,
+		["gemGenId2"] = -1,
+		["gemSlotType_3"] = -2147483296,
+		["gemGenId3"] = -1,
+		["gemSlotType_4"] = -2147483296,
+		["gemGenId4"] = -1
+	},
+	[91000] = { -- [Prototyping] Orb -- 【プロト用】オーブ
+		["wepParamId"] = 91000,
+		["gemSlotType_0"] = -2147483296,
+		["gemGenId0"] = -1,
+		["gemSlotType_1"] = -2147483296,
+		["gemGenId1"] = -1,
+		["gemSlotType_2"] = -2147483296,
+		["gemGenId2"] = -1,
+		["gemSlotType_3"] = -2147483296,
+		["gemGenId3"] = -1,
+		["gemSlotType_4"] = -2147483296,
+		["gemGenId4"] = -1
+	},
+	[201000] = { -- Long Sword -- ロングソード
+		["wepParamId"] = 201000,
+		["gemSlotType_0"] = 1,
+		["gemGenId0"] = 1,
+		["gemSlotType_1"] = -2147483296,
+		["gemGenId1"] = -1,
+		["gemSlotType_2"] = -2147483296,
+		["gemGenId2"] = -1,
+		["gemSlotType_3"] = -2147483296,
+		["gemGenId3"] = -1,
+		["gemSlotType_4"] = -2147483296,
+		["gemGenId4"] = -1
+	},
+	[1450000] = { -- Shield -- 盾
+		["wepParamId"] = 1450000,
+		["gemSlotType_0"] = 63,
+		["gemGenId0"] = 1,
+		["gemSlotType_1"] = 2,
+		["gemGenId1"] = 2,
+		["gemSlotType_2"] = -2147483296,
+		["gemGenId2"] = -1,
+		["gemSlotType_3"] = -2147483296,
+		["gemGenId3"] = -1,
+		["gemSlotType_4"] = -2147483296,
+		["gemGenId4"] = -1
+	}
+}

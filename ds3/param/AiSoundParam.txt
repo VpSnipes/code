@@ -1,0 +1,522 @@
+local AiSoundParam = {
+	[0] = { -- Default (do not edit) -- デフォルト（編集しない）
+		["Radius"] = 0,
+		["lifeFrame"] = 0,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1] = { -- Walk -- 歩き
+		["Radius"] = 0.5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2] = { -- Run -- 走り
+		["Radius"] = 6,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[3] = { -- Dash -- ダッシュ
+		["Radius"] = 7,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[4] = { -- Rolling -- ローリング
+		["Radius"] = 10,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[5] = { -- Landing -- 着地
+		["Radius"] = 8,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[6] = { -- A covert walk -- 隠密歩き
+		["Radius"] = 1,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[7] = { -- Covert Run -- 隠密走り
+		["Radius"] = 0.5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[8] = { -- Object Destruction -- オブジェクト破壊
+		["Radius"] = 20,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1000] = { -- Walk -- 歩き
+		["Radius"] = 0.4,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1010] = { -- Run -- 走り
+		["Radius"] = 5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1020] = { -- Dash -- ダッシュ
+		["Radius"] = 7,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1030] = { -- Rolling -- ローリング
+		["Radius"] = 7,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1040] = { -- Minimal landing -- 着地（極小）
+		["Radius"] = 1,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1050] = { -- Small landing -- 着地（小）
+		["Radius"] = 2,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1060] = { -- Normal landing -- 着地（普通）
+		["Radius"] = 5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1070] = { -- Large Landing -- 着地（大）
+		["Radius"] = 7,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 1,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1500] = { -- 
+		["Radius"] = 15,
+		["lifeFrame"] = 4,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 3,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1510] = { -- 
+		["Radius"] = 15,
+		["lifeFrame"] = 4,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 5,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1520] = { -- 
+		["Radius"] = 15,
+		["lifeFrame"] = 4,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 4,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[1600] = { -- 
+		["Radius"] = 5,
+		["lifeFrame"] = 4,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 2,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2000] = { -- Small attack sound -- 攻撃音小
+		["Radius"] = 2,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2010] = { -- During the attack sound -- 攻撃音中
+		["Radius"] = 4,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2020] = { -- Attack music -- 攻撃音大
+		["Radius"] = 6,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2030] = { -- Attack Sound Oversized -- 攻撃音特大
+		["Radius"] = 8,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2100] = { -- Attack Sound Small -- 攻撃発生音小
+		["Radius"] = 4,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2110] = { -- In the sound of an attack -- 攻撃発生音中
+		["Radius"] = 6,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2120] = { -- Attack music -- 攻撃発生音大
+		["Radius"] = 8,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2130] = { -- 
+		["Radius"] = 10,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2200] = { -- Attack sound small (normal sound) -- 攻撃音小（通常音）
+		["Radius"] = 2,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2210] = { -- 
+		["Radius"] = 4,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2220] = { -- 
+		["Radius"] = 6,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 1,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2300] = { -- 
+		["Radius"] = 4,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2310] = { -- 
+		["Radius"] = 6,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2320] = { -- 
+		["Radius"] = 8,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[3000] = { -- Object Destruction Sound Small -- オブジェクト破壊音小
+		["Radius"] = 4,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[3010] = { -- Object Breaking Sound -- オブジェクト破壊音中
+		["Radius"] = 7,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[3020] = { -- Object Destruction Music -- オブジェクト破壊音大
+		["Radius"] = 10,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[4000] = { -- Wake Up Sound -- 起きろ音
+		["Radius"] = 30,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[4010] = { -- Buddy Call Sound: Medium -- 仲間呼び音：中
+		["Radius"] = 5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 2,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[4020] = { -- Companions Call Sound: Small -- 仲間呼び音：小
+		["Radius"] = 30,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 2,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[5000] = { -- Anxious Sound One -- 気になる音1
+		["Radius"] = 5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 3,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[6000] = { -- Companion: Dead Soldier lantern -- 仲間呼び：亡者兵士ランタン
+		["Radius"] = 30,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 2,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9002] = { -- Mate call Test: Blue -- 仲間呼びテスト：ブルー
+		["Radius"] = 20,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 2,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9003] = { -- Unused -- 未使用
+		["Radius"] = 0,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9004] = { -- Per bullet -- 弾丸当たり
+		["Radius"] = 1,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9005] = { -- Per wall -- 壁当たり
+		["Radius"] = 1,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9006] = { -- Soul Coins -- ソウルコイン
+		["Radius"] = 13,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9007] = { -- Hallucinations -- 幻聴
+		["Radius"] = 5,
+		["lifeFrame"] = 1,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9008] = { -- Allure -- アラーム
+		["Radius"] = 0,
+		["lifeFrame"] = 0,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 1,
+		["InterestCategory"] = 1,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9990] = { -- 
+		["Radius"] = 0,
+		["lifeFrame"] = 0,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 0,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9991] = { -- 
+		["Radius"] = 0,
+		["lifeFrame"] = 0,
+		["bSpEffectEnable [ON_OFF]"] = 0,
+		["Type [AI_SOUND_RATE_TYPE]"] = 0,
+		["fakeTargetType [AI_SOUND_FAKE_TARGET_TYPE]"] = 0,
+		["InterestCategory"] = 0,
+		["UseHitDamageTeam [ON_OFF]"] = 0,
+		["pad"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

@@ -1,0 +1,450 @@
+local ToughnessParam = {
+	[1] = { -- Generic parameters for enemies -- 敵用の汎用パラメータ
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = -1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2] = { -- 
+		["Toughness"] = 0.2,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[3] = { -- 
+		["Toughness"] = 0.25,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[4] = { -- 
+		["Toughness"] = 0.3,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[5] = { -- 
+		["Toughness"] = 0.35,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[6] = { -- 
+		["Toughness"] = 0.4,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[7] = { -- 
+		["Toughness"] = 0.45,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[8] = { -- 
+		["Toughness"] = 0.5,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9] = { -- 
+		["Toughness"] = 0.55,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[10] = { -- Generic: 1.0 x -- 汎用：1.0倍
+		["Toughness"] = 0.6,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[11] = { -- 
+		["Toughness"] = 0.65,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[12] = { -- 
+		["Toughness"] = 0.7,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[13] = { -- 
+		["Toughness"] = 0.75,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[14] = { -- 
+		["Toughness"] = 0.8,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[15] = { -- Versatile: 1.5 x -- 汎用：1.5倍
+		["Toughness"] = 0.85,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[16] = { -- 
+		["Toughness"] = 0.9,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[17] = { -- 
+		["Toughness"] = 0.95,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[18] = { -- 
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[20] = { -- Generic: 2.0 X -- 汎用：2.0倍
+		["Toughness"] = 1.5,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[25] = { -- General Purpose: 2.5 x -- 汎用：2.5倍
+		["Toughness"] = 2,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[30] = { -- Generic: 3.0 x -- 汎用：3.0倍
+		["Toughness"] = 2.5,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[35] = { -- 
+		["Toughness"] = 3,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6354,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[50] = { -- 
+		["Toughness"] = 0.15,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6360,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[100] = { -- Attack: one hand: weak -- 攻撃：片手：弱
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[101] = { -- Attack: one hand: weak: Minimum warranty -- 攻撃：片手：弱：最低保障
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 20,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[110] = { -- Attack: one hand: Strong -- 攻撃：片手：強
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[111] = { -- Attack: one hand: strong: Minimum security -- 攻撃：片手：強：最低保障
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 20,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[120] = { -- Attack: one hand: Strong Max Infuser -- 攻撃：片手：強MAX溜め
+		["Toughness"] = 1.5,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[121] = { -- Attack: one hand: Strong max Infuser: Minimum security -- 攻撃：片手：強MAX溜め：最低保障
+		["Toughness"] = 1.5,
+		["DamageLvlThreshold"] = 20,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[130] = { -- 
+		["Toughness"] = 0.5,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[131] = { -- 
+		["Toughness"] = 0.5,
+		["DamageLvlThreshold"] = 20,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[150] = { -- 
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 80,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[160] = { -- 
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 80,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[170] = { -- 
+		["Toughness"] = 1.5,
+		["DamageLvlThreshold"] = 80,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[180] = { -- 
+		["Toughness"] = 0.5,
+		["DamageLvlThreshold"] = 80,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[200] = { -- 
+		["Toughness"] = 0.1,
+		["DamageLvlThreshold"] = 10,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[201] = { -- 
+		["Toughness"] = 0.15,
+		["DamageLvlThreshold"] = 15,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[202] = { -- 
+		["Toughness"] = 0.2,
+		["DamageLvlThreshold"] = 20,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[203] = { -- 
+		["Toughness"] = 0.25,
+		["DamageLvlThreshold"] = 25,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[204] = { -- 
+		["Toughness"] = 0.3,
+		["DamageLvlThreshold"] = 30,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[205] = { -- 
+		["Toughness"] = 0.35,
+		["DamageLvlThreshold"] = 35,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[206] = { -- 
+		["Toughness"] = 0.4,
+		["DamageLvlThreshold"] = 40,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[207] = { -- 
+		["Toughness"] = 0.45,
+		["DamageLvlThreshold"] = 45,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[208] = { -- 
+		["Toughness"] = 0.5,
+		["DamageLvlThreshold"] = 50,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[209] = { -- 
+		["Toughness"] = 0.55,
+		["DamageLvlThreshold"] = 55,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[210] = { -- 
+		["Toughness"] = 0.6,
+		["DamageLvlThreshold"] = 60,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[211] = { -- 
+		["Toughness"] = 0.65,
+		["DamageLvlThreshold"] = 65,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6352,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[212] = { -- 
+		["Toughness"] = 0.7,
+		["DamageLvlThreshold"] = 70,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[213] = { -- 
+		["Toughness"] = 0.75,
+		["DamageLvlThreshold"] = 75,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[214] = { -- 
+		["Toughness"] = 0.8,
+		["DamageLvlThreshold"] = 80,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[215] = { -- 
+		["Toughness"] = 0.85,
+		["DamageLvlThreshold"] = 85,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[216] = { -- 
+		["Toughness"] = 0.9,
+		["DamageLvlThreshold"] = 90,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[217] = { -- 
+		["Toughness"] = 0.95,
+		["DamageLvlThreshold"] = 95,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[218] = { -- 
+		["Toughness"] = 1,
+		["DamageLvlThreshold"] = 100,
+		["IsToughnessEffective"] = 1,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 6353,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[10000] = { -- 
+		["Toughness"] = 0,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[20000] = { -- 
+		["Toughness"] = 0,
+		["DamageLvlThreshold"] = 0,
+		["IsToughnessEffective"] = 0,
+		["pad1"] = "[0]",
+		["SpEffectId"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

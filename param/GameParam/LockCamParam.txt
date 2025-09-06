@@ -1,0 +1,344 @@
+local LockCamParam = {
+	[0] = { -- デフォルト値
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1] = { -- 召喚魔法射程距離指定用
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[101] = { -- 近距離
+		["camDistTarget"] = 2.2,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.22,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[102] = { -- 中距離
+		["camDistTarget"] = 3.2,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.32,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[103] = { -- 遠距離
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -20,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.6,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[104] = { -- ムカデ専用
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -20,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.1,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[105] = { -- ドラゴンゾンビ専用
+		["camDistTarget"] = 2.5,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[110] = { -- 通常_暗闇
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[111] = { -- 近距離_暗闇
+		["camDistTarget"] = 2.2,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.22,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[112] = { -- 中距離_暗闇
+		["camDistTarget"] = 3.2,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.32,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[113] = { -- 遠距離_暗闇
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -20,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.6,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[200] = { -- 【プロトマップ】暗闇
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -50,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.64,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[200] = { -- 【プロトマップ】ちょっと広い
+		["camDistTarget"] = 4.3,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.32,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[210] = { -- 【DLC】深淵の主戦用カメラ
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.3,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[211] = { -- 【DLC】アルトリウス戦用カメラ
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.3,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[212] = { -- 【DLC】黒竜戦用カメラ
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.48,
+		["chrOrgOffset_Y"] = 1.76,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[213] = { -- 【DLC】鎖人戦用カメラ
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[214] = { -- 【DLC】ゴー戦用カメラ
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.55,
+		["chrOrgOffset_Y"] = 1.72,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 46,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[220] = { -- 【DLC】闘技場専用ロックカメラ
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1000] = { -- 貪食ドラゴン専用
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1010] = { -- ガーゴイル用カメラ
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.72,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1100] = { -- 【1stマップ】つり橋
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -30,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.8,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 48,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1101] = { -- 【1stマップ】遠距離
+		["camDistTarget"] = 5.5,
+		["rotRangeMinX"] = -30,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.7,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 45,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1102] = { -- 【1stマップ】ボス部屋
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -10,
+		["lockRotXShiftRatio"] = 0.7,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1103] = { -- 【1stマップ】旧ボス部屋
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -55,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1210] = { -- 【DLC】金キメラ用カメラ
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.2,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1300] = { -- 墓場近距離
+		["camDistTarget"] = 3.3,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.32,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 41.5,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1301] = { -- 墓場遠距離
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -20,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.6,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1410] = { -- 廃都イザリス専用
+		["camDistTarget"] = 4.5,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 48,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1510] = { -- ガーゴイル用カメラ
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1511] = { -- ガーゴイル用カメラ_夜用
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[1700] = { -- シース戦闘用カメラ
+		["camDistTarget"] = 5,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.62,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10000] = { -- 近距離カメラ
+		["camDistTarget"] = 2.2,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.22,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10001] = { -- 中距離カメラ
+		["camDistTarget"] = 3.2,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.15,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10002] = { -- 遠距離カメラ
+		["camDistTarget"] = 6,
+		["rotRangeMinX"] = -20,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.7,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10003] = { -- 暗闇ロック
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.42,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10004] = { -- 【プロトマップ】暗闇
+		["camDistTarget"] = 4,
+		["rotRangeMinX"] = -50,
+		["lockRotXShiftRatio"] = 0.6,
+		["chrOrgOffset_Y"] = 1.64,
+		["chrLockRangeMaxRadius"] = 7,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	},
+	[10005] = { -- 【プロトマップ】ちょっと広い
+		["camDistTarget"] = 4.3,
+		["rotRangeMinX"] = -40,
+		["lockRotXShiftRatio"] = 0.4,
+		["chrOrgOffset_Y"] = 1.32,
+		["chrLockRangeMaxRadius"] = 15,
+		["camFovY"] = 43,
+		["pad"] = "[0|0|0|0|0|0|0|0]"
+	}
+}

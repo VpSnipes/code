@@ -1,0 +1,398 @@
+local MenuValueTableParam = {
+	[90] = { -- 
+		["Value"] = 1,
+		["TextId"] = 11330,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[91] = { -- 
+		["Value"] = 0,
+		["TextId"] = 11331,
+		["CompareType"] = 2,
+		["pad1"] = "[0|0|0]"
+	},
+	[100] = { -- A table that converts a number to an e-s character -- 数値をE～Sの文字へ変換するテーブル
+		["Value"] = 141,
+		["TextId"] = 11321,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[101] = { -- 
+		["Value"] = 101,
+		["TextId"] = 11322,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[102] = { -- 
+		["Value"] = 81,
+		["TextId"] = 11323,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[103] = { -- 
+		["Value"] = 51,
+		["TextId"] = 11324,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[104] = { -- 
+		["Value"] = 21,
+		["TextId"] = 11325,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[105] = { -- 
+		["Value"] = 1,
+		["TextId"] = 11326,
+		["CompareType"] = 1,
+		["pad1"] = "[0|0|0]"
+	},
+	[106] = { -- 
+		["Value"] = 0,
+		["TextId"] = 11320,
+		["CompareType"] = 2,
+		["pad1"] = "[0|0|0]"
+	},
+	[110] = { -- Pledge -- 誓約
+		["Value"] = 0,
+		["TextId"] = 11320,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[111] = { -- 
+		["Value"] = 1,
+		["TextId"] = 41001,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[112] = { -- 
+		["Value"] = 2,
+		["TextId"] = 41002,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[113] = { -- 
+		["Value"] = 3,
+		["TextId"] = 41003,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[114] = { -- 
+		["Value"] = 4,
+		["TextId"] = 41004,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[115] = { -- 
+		["Value"] = 5,
+		["TextId"] = 41005,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[116] = { -- 
+		["Value"] = 6,
+		["TextId"] = 41006,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[117] = { -- 
+		["Value"] = 7,
+		["TextId"] = 41007,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[118] = { -- 
+		["Value"] = 8,
+		["TextId"] = 41008,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[119] = { -- 
+		["Value"] = 9,
+		["TextId"] = 41009,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[120] = { -- 
+		["Value"] = 1,
+		["TextId"] = 60010,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[121] = { -- 
+		["Value"] = 3,
+		["TextId"] = 60015,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[122] = { -- 
+		["Value"] = 5,
+		["TextId"] = 60020,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[123] = { -- 
+		["Value"] = 7,
+		["TextId"] = 60025,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[124] = { -- 
+		["Value"] = 9,
+		["TextId"] = 60030,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[125] = { -- 
+		["Value"] = 11,
+		["TextId"] = 60035,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[126] = { -- 
+		["Value"] = 13,
+		["TextId"] = 60040,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[127] = { -- 
+		["Value"] = 15,
+		["TextId"] = 60045,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[128] = { -- 
+		["Value"] = 17,
+		["TextId"] = 60050,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[129] = { -- 
+		["Value"] = 19,
+		["TextId"] = 60055,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[130] = { -- 
+		["Value"] = 21,
+		["TextId"] = 60060,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[131] = { -- 
+		["Value"] = 23,
+		["TextId"] = 60065,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[132] = { -- 
+		["Value"] = 25,
+		["TextId"] = 60070,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[133] = { -- 
+		["Value"] = 27,
+		["TextId"] = 60075,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[134] = { -- 
+		["Value"] = 29,
+		["TextId"] = 60080,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[135] = { -- 
+		["Value"] = 31,
+		["TextId"] = 60085,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[136] = { -- 
+		["Value"] = 33,
+		["TextId"] = 60090,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[137] = { -- 
+		["Value"] = 35,
+		["TextId"] = 60090,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[138] = { -- 
+		["Value"] = 37,
+		["TextId"] = 60100,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[139] = { -- 
+		["Value"] = 39,
+		["TextId"] = 60155,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[140] = { -- 
+		["Value"] = 51,
+		["TextId"] = 60105,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[141] = { -- 
+		["Value"] = 53,
+		["TextId"] = 60110,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[142] = { -- 
+		["Value"] = 55,
+		["TextId"] = 60115,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[143] = { -- 
+		["Value"] = 57,
+		["TextId"] = 60120,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[144] = { -- 
+		["Value"] = 59,
+		["TextId"] = 60125,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[145] = { -- 
+		["Value"] = 61,
+		["TextId"] = 60130,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[146] = { -- 
+		["Value"] = 63,
+		["TextId"] = 60135,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[147] = { -- 
+		["Value"] = 65,
+		["TextId"] = 60140,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[148] = { -- 
+		["Value"] = 67,
+		["TextId"] = 60145,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[149] = { -- 
+		["Value"] = 69,
+		["TextId"] = 60150,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[150] = { -- 
+		["Value"] = 81,
+		["TextId"] = 60160,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[151] = { -- 
+		["Value"] = 83,
+		["TextId"] = 60165,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[152] = { -- 
+		["Value"] = 85,
+		["TextId"] = 60170,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[153] = { -- 
+		["Value"] = 87,
+		["TextId"] = 60175,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[154] = { -- 
+		["Value"] = 101,
+		["TextId"] = 60011,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[155] = { -- 
+		["Value"] = 103,
+		["TextId"] = 60016,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[156] = { -- 
+		["Value"] = 105,
+		["TextId"] = 60026,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[157] = { -- 
+		["Value"] = 107,
+		["TextId"] = 60031,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[158] = { -- 
+		["Value"] = 109,
+		["TextId"] = 60041,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[159] = { -- 
+		["Value"] = 111,
+		["TextId"] = 60051,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[160] = { -- 
+		["Value"] = 113,
+		["TextId"] = 60061,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[161] = { -- 
+		["Value"] = 115,
+		["TextId"] = 60071,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[162] = { -- 
+		["Value"] = 117,
+		["TextId"] = 60017,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[163] = { -- 
+		["Value"] = 119,
+		["TextId"] = 60046,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[164] = { -- 
+		["Value"] = 121,
+		["TextId"] = 60086,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[165] = { -- 
+		["Value"] = 131,
+		["TextId"] = 60151,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	},
+	[166] = { -- 
+		["Value"] = 133,
+		["TextId"] = 60027,
+		["CompareType"] = 0,
+		["pad1"] = "[0|0|0]"
+	}
+}

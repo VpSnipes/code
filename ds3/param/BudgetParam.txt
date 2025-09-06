@@ -1,0 +1,31 @@
+local BudgetParam = {
+	[0] = { -- Default (delete not allowed) -- デフォルト(削除禁止)
+		["MemoryBudget0"] = 3000,
+		["MemoryBudget1"] = 340,
+		["MemoryBudget2"] = 500,
+		["MemoryBudget3"] = 980,
+		["MemoryBudget4"] = 220,
+		["MemoryBudget5"] = 150,
+		["MemoryBudget6"] = 150,
+		["MemoryBudget7"] = 160,
+		["MemoryBudget8"] = 60,
+		["MemoryBudget9"] = 100,
+		["MemoryBudget10"] = 50,
+		["MemoryBudget11"] = 145,
+		["MemoryBudget12"] = 5,
+		["MemoryBudget13"] = 140,
+		["MemoryBudget14"] = 110,
+		["MemoryBudget15"] = 100,
+		["MemoryBudget16"] = 20,
+		["MemoryBudget17"] = 256,
+		["MemoryBudget18"] = 45,
+		["MemoryBudget19"] = 5,
+		["MemoryBudget20"] = 200,
+		["MemoryBudget21"] = 50,
+		["MemoryBudget22"] = 50,
+		["MemoryBudget23"] = 50,
+		["MemoryBudget24"] = 3000,
+		["MemoryBudget25"] = 370,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

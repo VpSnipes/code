@@ -1,0 +1,3383 @@
+local MenuPropertyLayoutParam = {
+	[0] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1000] = { -- Detail status: Normal item -- 詳細ステータス：通常アイテム
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1001] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 200,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31360,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1002] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 110,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31004,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1003] = { -- 
+		["LayoutPath"] = TopItem_1_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 111,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1004] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 112,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31005,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1005] = { -- 
+		["LayoutPath"] = TopItem_2_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 113,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1006] = { -- Detail status: Normal item: Termination -- 詳細ステータス：通常アイテム：終端
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 205,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31361,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1007] = { -- 
+		["LayoutPath"] = L_Item_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1008] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 201,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31314,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1009] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 202,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31315,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1010] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 203,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31316,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1011] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 204,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31317,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1012] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20006,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1013] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20003,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1014] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1100] = { -- 
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1101] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1102] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1103] = { -- 
+		["LayoutPath"] = TopItem_1_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1104] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1105] = { -- 
+		["LayoutPath"] = TopItem_2_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1106] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31351,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1107] = { -- 
+		["LayoutPath"] = L_Item_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1108] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1109] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1110] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1111] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1112] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20006,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1113] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1114] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1200] = { -- 
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1201] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1202] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1203] = { -- 
+		["LayoutPath"] = TopItem_1_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1204] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1205] = { -- 
+		["LayoutPath"] = TopItem_2_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1206] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1207] = { -- 
+		["LayoutPath"] = L_Item_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1208] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1209] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1210] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1211] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1212] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20006,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1213] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1214] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1500] = { -- 
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1501] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1502] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 110,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31004,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1503] = { -- 
+		["LayoutPath"] = TopItem_1_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 111,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1504] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 112,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31005,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1505] = { -- 
+		["LayoutPath"] = TopItem_2_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 113,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1506] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1507] = { -- 
+		["LayoutPath"] = L_Item_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1508] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1509] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1510] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1511] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1512] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20006,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1513] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[1514] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2000] = { -- Detail status: Weapons: Others -- 詳細ステータス：武器：その他
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2001] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 300,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31001,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2002] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 301,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31003,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2003] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 302,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31006,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2004] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 391,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31034,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2005] = { -- 
+		["LayoutPath"] = TopItem_3_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 391,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31034,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2006] = { -- 
+		["LayoutPath"] = TopItem_3_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 392,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2007] = { -- 
+		["LayoutPath"] = TopItem_3_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 393,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2008] = { -- 
+		["LayoutPath"] = TopItem_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31351,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2009] = { -- 
+		["LayoutPath"] = TopItem_5,
+		["PropertyId [MENU_PROPERTY_ID]"] = 380,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31350,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2010] = { -- 
+		["LayoutPath"] = TopItem_5_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 381,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2011] = { -- 
+		["LayoutPath"] = L_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 310,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31010,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2012] = { -- 
+		["LayoutPath"] = L_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 311,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31011,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2013] = { -- 
+		["LayoutPath"] = L_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 312,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31012,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2014] = { -- 
+		["LayoutPath"] = L_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 313,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31013,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2015] = { -- 
+		["LayoutPath"] = L_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 314,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31014,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2016] = { -- 
+		["LayoutPath"] = L_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 322,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31030,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2017] = { -- 
+		["LayoutPath"] = L_Item_06a,
+		["PropertyId [MENU_PROPERTY_ID]"] = 320,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31032,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2018] = { -- 
+		["LayoutPath"] = L_Item_06b,
+		["PropertyId [MENU_PROPERTY_ID]"] = 321,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31033,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2019] = { -- 
+		["LayoutPath"] = L_Item_00_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 315,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2020] = { -- 
+		["LayoutPath"] = L_Item_01_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 316,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2021] = { -- 
+		["LayoutPath"] = L_Item_02_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 317,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2022] = { -- 
+		["LayoutPath"] = L_Item_03_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 318,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2023] = { -- 
+		["LayoutPath"] = L_Item_04_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 319,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2024] = { -- 
+		["LayoutPath"] = L_Item_05_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2025] = { -- 
+		["LayoutPath"] = L_Item_06a_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2026] = { -- 
+		["LayoutPath"] = L_Item_06b_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2027] = { -- 
+		["LayoutPath"] = R_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 340,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31020,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2028] = { -- 
+		["LayoutPath"] = R_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 341,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31021,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2029] = { -- 
+		["LayoutPath"] = R_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 342,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31022,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2030] = { -- 
+		["LayoutPath"] = R_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 343,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31023,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2031] = { -- 
+		["LayoutPath"] = R_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 344,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31024,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2032] = { -- 
+		["LayoutPath"] = R_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 350,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31031,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2033] = { -- 
+		["LayoutPath"] = R_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2034] = { -- 
+		["LayoutPath"] = R_Item_00_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 345,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2035] = { -- 
+		["LayoutPath"] = R_Item_01_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 346,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2036] = { -- 
+		["LayoutPath"] = R_Item_02_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 347,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2037] = { -- 
+		["LayoutPath"] = R_Item_03_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 348,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2038] = { -- 
+		["LayoutPath"] = R_Item_04_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 349,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2039] = { -- 
+		["LayoutPath"] = R_Item_05_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 351,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2040] = { -- 
+		["LayoutPath"] = R_Item_06_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2041] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 331,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31051,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2042] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 330,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31050,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2043] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 334,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31054,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2044] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2045] = { -- 
+		["LayoutPath"] = Item_20,
+		["PropertyId [MENU_PROPERTY_ID]"] = 370,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31310,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2046] = { -- 
+		["LayoutPath"] = Item_21,
+		["PropertyId [MENU_PROPERTY_ID]"] = 371,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31311,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2047] = { -- 
+		["LayoutPath"] = Item_22,
+		["PropertyId [MENU_PROPERTY_ID]"] = 372,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31312,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2048] = { -- 
+		["LayoutPath"] = Item_23,
+		["PropertyId [MENU_PROPERTY_ID]"] = 373,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31313,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2049] = { -- 
+		["LayoutPath"] = Item_30,
+		["PropertyId [MENU_PROPERTY_ID]"] = 360,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31300,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2050] = { -- 
+		["LayoutPath"] = Item_31,
+		["PropertyId [MENU_PROPERTY_ID]"] = 361,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31301,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2051] = { -- 
+		["LayoutPath"] = Item_32,
+		["PropertyId [MENU_PROPERTY_ID]"] = 362,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31302,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2052] = { -- 
+		["LayoutPath"] = Item_33,
+		["PropertyId [MENU_PROPERTY_ID]"] = 363,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31303,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2053] = { -- 
+		["LayoutPath"] = Item_30_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 365,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2054] = { -- 
+		["LayoutPath"] = Item_31_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 366,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2055] = { -- 
+		["LayoutPath"] = Item_32_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 367,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2056] = { -- 
+		["LayoutPath"] = Item_33_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 368,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2057] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2058] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20001,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2059] = { -- Detail Status: Weapon: Other: termination -- 詳細ステータス：武器：その他：終端
+		["LayoutPath"] = StatusTitle_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20004,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2060] = { -- 
+		["LayoutPath"] = StatusTitle_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20003,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2061] = { -- 
+		["LayoutPath"] = StatusTitle_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20002,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2062] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2300] = { -- 
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2301] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 300,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31001,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2302] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 301,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31003,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2303] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 302,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31006,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2304] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 391,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31034,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2305] = { -- 
+		["LayoutPath"] = TopItem_3_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 391,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31034,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2306] = { -- 
+		["LayoutPath"] = TopItem_3_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 392,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2307] = { -- 
+		["LayoutPath"] = TopItem_3_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 393,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2308] = { -- 
+		["LayoutPath"] = TopItem_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31351,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2309] = { -- 
+		["LayoutPath"] = TopItem_5,
+		["PropertyId [MENU_PROPERTY_ID]"] = 380,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31350,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2310] = { -- 
+		["LayoutPath"] = TopItem_5_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 381,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2311] = { -- 
+		["LayoutPath"] = L_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 310,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31010,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2312] = { -- 
+		["LayoutPath"] = L_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 311,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31011,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2313] = { -- 
+		["LayoutPath"] = L_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 312,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31012,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2314] = { -- 
+		["LayoutPath"] = L_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 313,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31013,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2315] = { -- 
+		["LayoutPath"] = L_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 314,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31014,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2316] = { -- 
+		["LayoutPath"] = L_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 322,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31030,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2317] = { -- 
+		["LayoutPath"] = L_Item_06a,
+		["PropertyId [MENU_PROPERTY_ID]"] = 320,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31032,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2318] = { -- 
+		["LayoutPath"] = L_Item_06b,
+		["PropertyId [MENU_PROPERTY_ID]"] = 321,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31033,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2319] = { -- 
+		["LayoutPath"] = L_Item_00_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 315,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2320] = { -- 
+		["LayoutPath"] = L_Item_01_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 316,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2321] = { -- 
+		["LayoutPath"] = L_Item_02_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 317,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2322] = { -- 
+		["LayoutPath"] = L_Item_03_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 318,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2323] = { -- 
+		["LayoutPath"] = L_Item_04_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 319,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2324] = { -- 
+		["LayoutPath"] = L_Item_05_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2325] = { -- 
+		["LayoutPath"] = L_Item_06a_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2326] = { -- 
+		["LayoutPath"] = L_Item_06b_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2327] = { -- 
+		["LayoutPath"] = R_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 340,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31020,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2328] = { -- 
+		["LayoutPath"] = R_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 341,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31021,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2329] = { -- 
+		["LayoutPath"] = R_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 342,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31022,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2330] = { -- 
+		["LayoutPath"] = R_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 343,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31023,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2331] = { -- 
+		["LayoutPath"] = R_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 344,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31024,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2332] = { -- 
+		["LayoutPath"] = R_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 350,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31031,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2333] = { -- 
+		["LayoutPath"] = R_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2334] = { -- 
+		["LayoutPath"] = R_Item_00_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 345,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2335] = { -- 
+		["LayoutPath"] = R_Item_01_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 346,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2336] = { -- 
+		["LayoutPath"] = R_Item_02_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 347,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2337] = { -- 
+		["LayoutPath"] = R_Item_03_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 348,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2338] = { -- 
+		["LayoutPath"] = R_Item_04_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 349,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2339] = { -- 
+		["LayoutPath"] = R_Item_05_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 351,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2340] = { -- 
+		["LayoutPath"] = R_Item_06_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2341] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 331,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31051,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2342] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 330,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31050,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2343] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 334,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31054,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2344] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2345] = { -- 
+		["LayoutPath"] = Item_20,
+		["PropertyId [MENU_PROPERTY_ID]"] = 370,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31314,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2346] = { -- 
+		["LayoutPath"] = Item_21,
+		["PropertyId [MENU_PROPERTY_ID]"] = 371,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31315,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2347] = { -- 
+		["LayoutPath"] = Item_22,
+		["PropertyId [MENU_PROPERTY_ID]"] = 372,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31316,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2348] = { -- 
+		["LayoutPath"] = Item_23,
+		["PropertyId [MENU_PROPERTY_ID]"] = 373,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31317,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2349] = { -- 
+		["LayoutPath"] = Item_30,
+		["PropertyId [MENU_PROPERTY_ID]"] = 360,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31300,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2350] = { -- 
+		["LayoutPath"] = Item_31,
+		["PropertyId [MENU_PROPERTY_ID]"] = 361,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31301,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2351] = { -- 
+		["LayoutPath"] = Item_32,
+		["PropertyId [MENU_PROPERTY_ID]"] = 362,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31302,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2352] = { -- 
+		["LayoutPath"] = Item_33,
+		["PropertyId [MENU_PROPERTY_ID]"] = 363,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31303,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2353] = { -- 
+		["LayoutPath"] = Item_30_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 365,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2354] = { -- 
+		["LayoutPath"] = Item_31_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 366,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2355] = { -- 
+		["LayoutPath"] = Item_32_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 367,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2356] = { -- 
+		["LayoutPath"] = Item_33_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 368,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2357] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2358] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20001,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2359] = { -- 
+		["LayoutPath"] = StatusTitle_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20004,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2360] = { -- 
+		["LayoutPath"] = StatusTitle_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20003,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2361] = { -- 
+		["LayoutPath"] = StatusTitle_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20002,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[2362] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4000] = { -- Detail Status: Armor -- 詳細ステータス：防具
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4001] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4002] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4003] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31351,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4004] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 420,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31350,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4005] = { -- 
+		["LayoutPath"] = TopItem_3_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 421,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4006] = { -- 
+		["LayoutPath"] = L_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 430,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31180,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4007] = { -- 
+		["LayoutPath"] = L_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 431,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31181,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4008] = { -- 
+		["LayoutPath"] = L_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 432,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31182,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4009] = { -- 
+		["LayoutPath"] = L_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 433,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31183,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4010] = { -- 
+		["LayoutPath"] = L_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 434,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31184,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4011] = { -- 
+		["LayoutPath"] = L_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 435,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31185,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4012] = { -- 
+		["LayoutPath"] = L_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 436,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31186,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4013] = { -- 
+		["LayoutPath"] = L_Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 437,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31187,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4014] = { -- 
+		["LayoutPath"] = R_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 412,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31191,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4015] = { -- 
+		["LayoutPath"] = R_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 411,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31190,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4016] = { -- 
+		["LayoutPath"] = R_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 414,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31193,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4017] = { -- 
+		["LayoutPath"] = R_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 413,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31192,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4018] = { -- 
+		["LayoutPath"] = R_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 415,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4019] = { -- 
+		["LayoutPath"] = R_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4020] = { -- 
+		["LayoutPath"] = R_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4021] = { -- 
+		["LayoutPath"] = R_Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4022] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20012,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4023] = { -- Detail Status: Armor: Termination -- 詳細ステータス：防具：終端
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20005,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[4024] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5000] = { -- Detail Status: Spelling -- 詳細ステータス：スペル
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5001] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 500,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31002,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5002] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5003] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 110,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31004,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5004] = { -- 
+		["LayoutPath"] = TopItem_2_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 111,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5005] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 112,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31005,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5006] = { -- 
+		["LayoutPath"] = TopItem_3_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 113,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5007] = { -- 
+		["LayoutPath"] = TopItem_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 520,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31041,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5008] = { -- 
+		["LayoutPath"] = TopItem_5,
+		["PropertyId [MENU_PROPERTY_ID]"] = 502,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31040,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5009] = { -- 
+		["LayoutPath"] = L_Item_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5010] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 504,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31302,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5011] = { -- Detail status: spelling: Terminating -- 詳細ステータス：スペル：終端
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5012] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 505,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31303,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5013] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5014] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20006,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5015] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20002,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[5016] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6000] = { -- Detail status: Arrow, Bolt -- 詳細ステータス：矢、ボルト
+		["LayoutPath"] = Title,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6001] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 600,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31001,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6002] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 601,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31003,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6003] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 110,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31004,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6004] = { -- 
+		["LayoutPath"] = TopItem_2_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 111,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6005] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 112,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31005,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6006] = { -- 
+		["LayoutPath"] = TopItem_3_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 113,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6007] = { -- 
+		["LayoutPath"] = L_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 610,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31010,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6008] = { -- 
+		["LayoutPath"] = L_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 611,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31011,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6009] = { -- 
+		["LayoutPath"] = L_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 612,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31012,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6010] = { -- 
+		["LayoutPath"] = L_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 613,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31013,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6011] = { -- 
+		["LayoutPath"] = L_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 615,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31014,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6012] = { -- 
+		["LayoutPath"] = L_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 614,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31030,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6013] = { -- 
+		["LayoutPath"] = R_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6014] = { -- 
+		["LayoutPath"] = R_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6015] = { -- 
+		["LayoutPath"] = R_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6016] = { -- 
+		["LayoutPath"] = R_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6017] = { -- 
+		["LayoutPath"] = R_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6018] = { -- 
+		["LayoutPath"] = R_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6019] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 621,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31051,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6020] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 620,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31050,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6021] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 624,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31054,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6022] = { -- Detail status: Arrow, Bolt: termination -- 詳細ステータス：矢、ボルト：終端
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6023] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6024] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20004,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[6025] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10000] = { -- Player Status: First page -- プレイヤーステータス：1ページ目
+		["LayoutPath"] = Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10008,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10001] = { -- 
+		["LayoutPath"] = Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10013,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30203,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10002] = { -- 
+		["LayoutPath"] = Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30400,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10003] = { -- 
+		["LayoutPath"] = Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10102,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30402,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10004] = { -- 
+		["LayoutPath"] = Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30401,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10005] = { -- 
+		["LayoutPath"] = Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10105,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30405,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10006] = { -- 
+		["LayoutPath"] = Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30403,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10007] = { -- 
+		["LayoutPath"] = Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10104,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30404,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10008] = { -- 
+		["LayoutPath"] = Item_08,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10106,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30406,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10009] = { -- 
+		["LayoutPath"] = Item_09,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10107,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30407,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10010] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10109,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30409,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10011] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10200,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30500,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10012] = { -- 
+		["LayoutPath"] = Item_11_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10201,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10013] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10202,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30501,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10014] = { -- 
+		["LayoutPath"] = Item_12_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10203,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10015] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10204,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30502,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10016] = { -- 
+		["LayoutPath"] = Item_14,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10017] = { -- 
+		["LayoutPath"] = Item_15,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10205,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30510,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10018] = { -- 
+		["LayoutPath"] = Item_15_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10206,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10019] = { -- 
+		["LayoutPath"] = Item_16,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10227,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10020] = { -- 
+		["LayoutPath"] = Item_17,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10225,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30562,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10021] = { -- 
+		["LayoutPath"] = Item_18,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10224,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30561,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10022] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10023] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[10024] = { -- Player Status: First page: End -- プレイヤーステータス：1ページ目：終端
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11000] = { -- Player Status: Second page -- プレイヤーステータス：2ページ目
+		["LayoutPath"] = Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10207,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30520,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11001] = { -- 
+		["LayoutPath"] = Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10208,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30521,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11002] = { -- 
+		["LayoutPath"] = Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10209,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30522,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11003] = { -- 
+		["LayoutPath"] = Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10210,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30523,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11004] = { -- 
+		["LayoutPath"] = Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10211,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30524,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11005] = { -- 
+		["LayoutPath"] = Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10212,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30525,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11006] = { -- 
+		["LayoutPath"] = Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10213,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30580,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11007] = { -- 
+		["LayoutPath"] = Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10214,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30581,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11008] = { -- 
+		["LayoutPath"] = Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10215,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30582,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11009] = { -- 
+		["LayoutPath"] = Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10216,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30583,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11010] = { -- 
+		["LayoutPath"] = Item_14,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10217,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30584,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11011] = { -- 
+		["LayoutPath"] = Item_15,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10218,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30585,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11012] = { -- 
+		["LayoutPath"] = Item_16,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10219,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30586,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11013] = { -- 
+		["LayoutPath"] = Item_17,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10258,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30587,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11014] = { -- 
+		["LayoutPath"] = Item_20,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10221,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30591,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11015] = { -- 
+		["LayoutPath"] = Item_21,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10220,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30590,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11016] = { -- 
+		["LayoutPath"] = Item_22,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10263,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30593,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11017] = { -- 
+		["LayoutPath"] = Item_23,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10222,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30592,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11018] = { -- 
+		["LayoutPath"] = Item_10_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10242,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11019] = { -- 
+		["LayoutPath"] = Item_11_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10259,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11020] = { -- 
+		["LayoutPath"] = Item_12_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10260,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11021] = { -- 
+		["LayoutPath"] = Item_13_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10261,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11022] = { -- 
+		["LayoutPath"] = Item_14_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10243,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11023] = { -- 
+		["LayoutPath"] = Item_15_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10244,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11024] = { -- 
+		["LayoutPath"] = Item_16_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10245,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11025] = { -- 
+		["LayoutPath"] = Item_17_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10262,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11026] = { -- 
+		["LayoutPath"] = Item_20_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10264,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11027] = { -- 
+		["LayoutPath"] = Item_21_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10265,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11028] = { -- 
+		["LayoutPath"] = Item_22_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10266,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11029] = { -- 
+		["LayoutPath"] = Item_23_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10267,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11030] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11031] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20011,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11032] = { -- 
+		["LayoutPath"] = StatusTitle_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20005,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11033] = { -- Player Status: second page: termination -- プレイヤーステータス：2ページ目：終端
+		["LayoutPath"] = StatusTitle_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20012,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11034] = { -- 
+		["LayoutPath"] = StatusTitle_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20013,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[11035] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15000] = { -- Status: Second page (player info) -- ステータス：2ページ目（プレイヤー情報）
+		["LayoutPath"] = PlayerName,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10000,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30100,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15001] = { -- 
+		["LayoutPath"] = Item_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10001,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30101,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15002] = { -- 
+		["LayoutPath"] = Item_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10012,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30301,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15003] = { -- 
+		["LayoutPath"] = Item_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10002,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30102,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15004] = { -- 
+		["LayoutPath"] = Item_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10003,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30103,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15005] = { -- 
+		["LayoutPath"] = Item_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10011,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30300,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15006] = { -- Status: Second page: termination -- ステータス：2ページ目：終端
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15500] = { -- 
+		["LayoutPath"] = Item_0_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10011,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30300,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15501] = { -- 
+		["LayoutPath"] = Item_1_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10008,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15502] = { -- 
+		["LayoutPath"] = Item_2_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10013,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30203,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15503] = { -- 
+		["LayoutPath"] = Item_3_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15504] = { -- 
+		["LayoutPath"] = Item_4_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10010,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30202,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15505] = { -- 
+		["LayoutPath"] = LowerLeft_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30400,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15506] = { -- 
+		["LayoutPath"] = LowerLeft_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10102,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30402,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15507] = { -- 
+		["LayoutPath"] = LowerLeft_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30401,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15508] = { -- 
+		["LayoutPath"] = LowerLeft_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10105,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30405,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15509] = { -- 
+		["LayoutPath"] = LowerLeft_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30403,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15510] = { -- 
+		["LayoutPath"] = LowerLeft_5,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10104,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30404,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15511] = { -- 
+		["LayoutPath"] = LowerLeft_6,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10106,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30406,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15512] = { -- 
+		["LayoutPath"] = LowerLeft_7,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10107,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30407,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15513] = { -- 
+		["LayoutPath"] = LowerLeft_8,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10109,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30409,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15514] = { -- 
+		["LayoutPath"] = PlayerName,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10000,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15515] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20008,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[15516] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16000] = { -- Status: First page (player status) -- ステータス：1ページ目（プレイヤーステータス）
+		["LayoutPath"] = L_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10200,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30500,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16001] = { -- 
+		["LayoutPath"] = L_Item_00_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10201,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16002] = { -- 
+		["LayoutPath"] = L_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10202,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30501,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16003] = { -- 
+		["LayoutPath"] = L_Item_01_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10203,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16004] = { -- 
+		["LayoutPath"] = L_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10204,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30502,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16005] = { -- 
+		["LayoutPath"] = L_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10205,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30510,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16006] = { -- 
+		["LayoutPath"] = L_Item_03_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10206,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16007] = { -- 
+		["LayoutPath"] = L_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10227,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16008] = { -- 
+		["LayoutPath"] = L_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10225,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30562,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16009] = { -- 
+		["LayoutPath"] = L_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16010] = { -- 
+		["LayoutPath"] = L_Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16011] = { -- 
+		["LayoutPath"] = L_Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10207,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30520,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16012] = { -- 
+		["LayoutPath"] = L_Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10208,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30521,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16013] = { -- 
+		["LayoutPath"] = L_Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10209,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30522,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16014] = { -- 
+		["LayoutPath"] = L_Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10210,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30523,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16015] = { -- 
+		["LayoutPath"] = L_Item_14,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10211,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30524,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16016] = { -- 
+		["LayoutPath"] = L_Item_15,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10212,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30525,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16017] = { -- 
+		["LayoutPath"] = R_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10213,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30580,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16018] = { -- 
+		["LayoutPath"] = R_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10214,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30581,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16019] = { -- 
+		["LayoutPath"] = R_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10215,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30582,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16020] = { -- 
+		["LayoutPath"] = R_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10216,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30583,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16021] = { -- 
+		["LayoutPath"] = R_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10217,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30584,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16022] = { -- 
+		["LayoutPath"] = R_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10218,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30585,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16023] = { -- 
+		["LayoutPath"] = R_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10219,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30586,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16024] = { -- 
+		["LayoutPath"] = R_Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10258,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30587,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16025] = { -- 
+		["LayoutPath"] = R_Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10221,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30591,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16026] = { -- 
+		["LayoutPath"] = R_Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10220,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30590,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16027] = { -- 
+		["LayoutPath"] = R_Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10263,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30593,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16028] = { -- 
+		["LayoutPath"] = R_Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10222,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30592,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16029] = { -- 
+		["LayoutPath"] = R_Item_14,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10224,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30561,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16030] = { -- 
+		["LayoutPath"] = R_Item_00_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10242,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16031] = { -- 
+		["LayoutPath"] = R_Item_01_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10259,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16032] = { -- 
+		["LayoutPath"] = R_Item_02_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10260,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16033] = { -- 
+		["LayoutPath"] = R_Item_03_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10261,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16034] = { -- 
+		["LayoutPath"] = R_Item_04_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10243,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16035] = { -- 
+		["LayoutPath"] = R_Item_05_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10244,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16036] = { -- 
+		["LayoutPath"] = R_Item_06_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10245,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16037] = { -- 
+		["LayoutPath"] = R_Item_07_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10262,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16038] = { -- 
+		["LayoutPath"] = R_Item_10_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10264,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16039] = { -- 
+		["LayoutPath"] = R_Item_11_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10265,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16040] = { -- 
+		["LayoutPath"] = R_Item_12_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10266,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16041] = { -- 
+		["LayoutPath"] = R_Item_13_plus,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10267,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16042] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20009,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16043] = { -- Status: first page: termination -- ステータス：1ページ目：終端
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16044] = { -- 
+		["LayoutPath"] = StatusTitle_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20011,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16045] = { -- 
+		["LayoutPath"] = StatusTitle_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20005,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16046] = { -- 
+		["LayoutPath"] = StatusTitle_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20012,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16047] = { -- 
+		["LayoutPath"] = StatusTitle_5,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20013,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[16048] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20000] = { -- Inventory: Top -- インベントリ：上部
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20001] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20002] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20100] = { -- Shop: Top -- ショップ：上部
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20101] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 120,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 32000,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20102] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20200] = { -- Shop For Sale: Top -- 売却ショップ：上部
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20201] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 121,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 32010,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20202] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20300] = { -- 
+		["LayoutPath"] = Weight_Rate,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10226,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30511,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20301] = { -- 
+		["LayoutPath"] = Weight_Current,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10205,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30510,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20302] = { -- 
+		["LayoutPath"] = Weight_Max,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10206,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20303] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20400] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20401] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 120,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 32001,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20402] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20500] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20501] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 120,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 32002,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20502] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20600] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20601] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 120,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 32003,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20602] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20700] = { -- 
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20701] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 120,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 32004,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20702] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20900] = { -- Other item selection system: Top -- その他アイテム選択系：上部
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20901] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 110,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31004,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[20902] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30000] = { -- Level Up Left -- レベルアップ左側
+		["LayoutPath"] = Item_0_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10008,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30001] = { -- 
+		["LayoutPath"] = Item_1_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10013,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30203,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30002] = { -- 
+		["LayoutPath"] = Item_2_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10009,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30201,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30003] = { -- 
+		["LayoutPath"] = Item_3_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10010,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30202,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30004] = { -- 
+		["LayoutPath"] = Item_4_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30005] = { -- 
+		["LayoutPath"] = LowerLeft_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30400,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30006] = { -- 
+		["LayoutPath"] = LowerLeft_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10102,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30402,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30007] = { -- 
+		["LayoutPath"] = LowerLeft_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30401,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30008] = { -- 
+		["LayoutPath"] = LowerLeft_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10105,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30405,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30009] = { -- 
+		["LayoutPath"] = LowerLeft_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30403,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30010] = { -- 
+		["LayoutPath"] = LowerLeft_5,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10104,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30404,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30011] = { -- 
+		["LayoutPath"] = LowerLeft_6,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10106,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30406,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30012] = { -- 
+		["LayoutPath"] = LowerLeft_7,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10107,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30407,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30013] = { -- 
+		["LayoutPath"] = LowerLeft_8,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10109,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30409,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30014] = { -- 
+		["LayoutPath"] = PlayerName,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10000,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30015] = { -- Level Up left: End -- レベルアップ左側：終端
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20008,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[30016] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31000] = { -- Level Up Right -- レベルアップ右側
+		["LayoutPath"] = L_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10201,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30500,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31001] = { -- 
+		["LayoutPath"] = L_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10203,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30501,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31002] = { -- 
+		["LayoutPath"] = L_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10204,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30502,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31003] = { -- 
+		["LayoutPath"] = L_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10206,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30512,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31004] = { -- 
+		["LayoutPath"] = L_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10227,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 31200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31005] = { -- 
+		["LayoutPath"] = L_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10225,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30562,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31006] = { -- 
+		["LayoutPath"] = L_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31007] = { -- 
+		["LayoutPath"] = L_Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31008] = { -- 
+		["LayoutPath"] = L_Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10207,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30520,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31009] = { -- 
+		["LayoutPath"] = L_Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10208,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30521,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31010] = { -- 
+		["LayoutPath"] = L_Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10209,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30522,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31011] = { -- 
+		["LayoutPath"] = L_Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10210,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30523,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31012] = { -- 
+		["LayoutPath"] = L_Item_14,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10211,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30524,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31013] = { -- 
+		["LayoutPath"] = L_Item_15,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10212,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30525,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31014] = { -- 
+		["LayoutPath"] = R_Item_00,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10213,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30530,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31015] = { -- 
+		["LayoutPath"] = R_Item_01,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10214,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30531,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31016] = { -- 
+		["LayoutPath"] = R_Item_02,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10215,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30532,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31017] = { -- 
+		["LayoutPath"] = R_Item_03,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10216,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30533,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31018] = { -- 
+		["LayoutPath"] = R_Item_04,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10217,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30534,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31019] = { -- 
+		["LayoutPath"] = R_Item_05,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10218,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30535,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31020] = { -- 
+		["LayoutPath"] = R_Item_06,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10219,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30536,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31021] = { -- 
+		["LayoutPath"] = R_Item_07,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10258,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30537,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31022] = { -- 
+		["LayoutPath"] = R_Item_10,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10221,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30541,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31023] = { -- 
+		["LayoutPath"] = R_Item_11,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10220,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30540,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31024] = { -- 
+		["LayoutPath"] = R_Item_12,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10263,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30543,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31025] = { -- 
+		["LayoutPath"] = R_Item_13,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10222,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30542,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31026] = { -- 
+		["LayoutPath"] = R_Item_14,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10224,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30561,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31027] = { -- 
+		["LayoutPath"] = StatusTitle_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20009,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31028] = { -- 
+		["LayoutPath"] = StatusTitle_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31029] = { -- 
+		["LayoutPath"] = StatusTitle_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20000,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31030] = { -- 
+		["LayoutPath"] = StatusTitle_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20011,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31031] = { -- Level Up right: End -- レベルアップ右側：終端
+		["LayoutPath"] = StatusTitle_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 20005,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[31032] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40000] = { -- Character make top: Top -- キャラメイクトップ：上部
+		["LayoutPath"] = TopItem_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10000,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40001] = { -- 
+		["LayoutPath"] = TopItem_1,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10001,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40002] = { -- 
+		["LayoutPath"] = TopItem_2,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10012,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40003] = { -- 
+		["LayoutPath"] = TopItem_3,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10002,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40004] = { -- 
+		["LayoutPath"] = TopItem_4,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10003,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40005] = { -- Character make top: Bottom -- キャラメイクトップ：下部
+		["LayoutPath"] = Bottom/Item_0_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10008,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30200,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40006] = { -- 
+		["LayoutPath"] = Bottom/Item_1_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10100,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30400,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40007] = { -- 
+		["LayoutPath"] = Bottom/Item_2_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10102,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30402,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40008] = { -- 
+		["LayoutPath"] = Bottom/Item_3_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10101,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30401,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40009] = { -- 
+		["LayoutPath"] = Bottom/Item_4_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10105,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30405,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40010] = { -- 
+		["LayoutPath"] = Bottom/Item_5_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10103,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30403,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40011] = { -- 
+		["LayoutPath"] = Bottom/Item_6_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10104,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30404,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40012] = { -- 
+		["LayoutPath"] = Bottom/Item_7_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10106,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30406,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40013] = { -- 
+		["LayoutPath"] = Bottom/Item_8_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10107,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30407,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40014] = { -- 
+		["LayoutPath"] = Bottom/Item_9_0,
+		["PropertyId [MENU_PROPERTY_ID]"] = 10109,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 30409,
+		["pad1"] = "[0|0|0|0]"
+	},
+	[40015] = { -- 
+		["LayoutPath"] = ,
+		["PropertyId [MENU_PROPERTY_ID]"] = 0,
+		["captionTextId"] = 0,
+		["HelpTextId"] = 0,
+		["pad1"] = "[0|0|0|0]"
+	}
+}

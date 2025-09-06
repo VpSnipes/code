@@ -1,0 +1,3132 @@
+local CharMakeMenuTopParam = {
+	[1] = { -- Gender -- 性別
+		["CommandID"] = 20,
+		["FaceParamID"] = 402012,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 3,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[2] = { -- Age group -- 年齢層
+		["CommandID"] = 21,
+		["FaceParamID"] = 402013,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[3] = { -- Voice -- 声
+		["CommandID"] = 22,
+		["FaceParamID"] = 420001,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[4] = { -- Physique -- 体格
+		["CommandID"] = 10,
+		["FaceParamID"] = 420010,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[5] = { -- -----{Scale Adjustment -- -----｛スケール調整
+		["CommandID"] = 4,
+		["FaceParamID"] = 420055,
+		["TableID"] = 202,
+		["ViewCondition"] = 120,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[6] = { -- Head -- 頭部
+		["CommandID"] = 4,
+		["FaceParamID"] = 420056,
+		["TableID"] = 201,
+		["ViewCondition"] = 130,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[7] = { -- Chest -- 胸部
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[8] = { -- Abdomen -- 腹部
+		["CommandID"] = 23,
+		["FaceParamID"] = 420002,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 4,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[9] = { -- Arm part -- 腕部
+		["CommandID"] = 10,
+		["FaceParamID"] = 420003,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[10] = { -- Leg -- 脚部
+		["CommandID"] = 1,
+		["FaceParamID"] = 423000,
+		["TableID"] = 136,
+		["ViewCondition"] = 422000,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[11] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423001,
+		["TableID"] = 137,
+		["ViewCondition"] = 422002,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[12] = { -- Flesh-colored base -- 肌色ベース
+		["CommandID"] = 1,
+		["FaceParamID"] = 423002,
+		["TableID"] = 138,
+		["ViewCondition"] = 422004,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[13] = { -- -----{Skin Tone -- -----｛肌の色調
+		["CommandID"] = 1,
+		["FaceParamID"] = 423003,
+		["TableID"] = 139,
+		["ViewCondition"] = 422006,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[14] = { -- Skin brightness -- 肌の明るさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423004,
+		["TableID"] = 140,
+		["ViewCondition"] = 422008,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[15] = { -- Skin Color Adjustment 1 -- 肌色調整１
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[16] = { -- Skin Color Adjustment 2 -- 肌色調整２
+		["CommandID"] = 24,
+		["FaceParamID"] = 420006,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 4,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[17] = { -- Skin Color Adjustment 3 -- 肌色調整３
+		["CommandID"] = 10,
+		["FaceParamID"] = 420007,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 4,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[18] = { -- Bridge color -- 鼻梁の色
+		["CommandID"] = 12,
+		["FaceParamID"] = 420049,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[19] = { -- Cheek color -- 頬の色
+		["CommandID"] = 10,
+		["FaceParamID"] = 420011,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[20] = { -- Law Line -- 法令線
+		["CommandID"] = 1,
+		["FaceParamID"] = 423020,
+		["TableID"] = 96,
+		["ViewCondition"] = 422030,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[21] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423021,
+		["TableID"] = 97,
+		["ViewCondition"] = 422032,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[22] = { -- Face Base -- 顔ベース
+		["CommandID"] = 1,
+		["FaceParamID"] = 423022,
+		["TableID"] = 99,
+		["ViewCondition"] = 422034,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[23] = { -- Face Base -- 顔ベース
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[24] = { -- -----{Face Details -- -----｛顔詳細
+		["CommandID"] = 10,
+		["FaceParamID"] = 420012,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[25] = { -- A similar face -- 似た顔
+		["CommandID"] = 10,
+		["FaceParamID"] = 420018,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[26] = { -- -----{Characterizing -- -----｛特徴付け
+		["CommandID"] = 1,
+		["FaceParamID"] = 423050,
+		["TableID"] = 0,
+		["ViewCondition"] = 422052,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[27] = { -- Age Image -- 年齢イメージ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423051,
+		["TableID"] = 1,
+		["ViewCondition"] = 422054,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[28] = { -- Gender image -- 性別イメージ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423052,
+		["TableID"] = 3,
+		["ViewCondition"] = 422056,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[29] = { -- Shape exaggerated -- 形状誇張
+		["CommandID"] = 1,
+		["FaceParamID"] = 423053,
+		["TableID"] = 4,
+		["ViewCondition"] = 422058,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[30] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423054,
+		["TableID"] = 5,
+		["ViewCondition"] = 422060,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[31] = { -- -----{Face Shape -- -----｛顔の形状
+		["CommandID"] = 1,
+		["FaceParamID"] = 423055,
+		["TableID"] = 6,
+		["ViewCondition"] = 422062,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[32] = { -- -----{Face Balance -- -----｛顔のバランス
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[33] = { -- Nose ratio -- 鼻の占める比率
+		["CommandID"] = 10,
+		["FaceParamID"] = 420019,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[34] = { -- Nose and forehead ratio -- 鼻と額の比率
+		["CommandID"] = 1,
+		["FaceParamID"] = 423060,
+		["TableID"] = 15,
+		["ViewCondition"] = 422064,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[35] = { -- Face irregularities -- 顔の凹凸
+		["CommandID"] = 1,
+		["FaceParamID"] = 423061,
+		["TableID"] = 16,
+		["ViewCondition"] = 422066,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[36] = { -- Distance between face parts -- 顔パーツの上下の間隔
+		["CommandID"] = 1,
+		["FaceParamID"] = 423062,
+		["TableID"] = 17,
+		["ViewCondition"] = 422068,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[37] = { -- Tilt of Face Parts -- 顔パーツの傾き
+		["CommandID"] = 1,
+		["FaceParamID"] = 423063,
+		["TableID"] = 18,
+		["ViewCondition"] = 422070,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[38] = { -- Left and right spacing of face parts -- 顔パーツの左右の間隔
+		["CommandID"] = 1,
+		["FaceParamID"] = 423064,
+		["TableID"] = 19,
+		["ViewCondition"] = 422072,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[39] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423065,
+		["TableID"] = 20,
+		["ViewCondition"] = 422074,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[40] = { -- -----{forehead/eyebrows -- -----｛額/眉間
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[41] = { -- Forehead depth -- 額の深さ
+		["CommandID"] = 10,
+		["FaceParamID"] = 420020,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[42] = { -- Forehead irregularities -- 額の凹凸
+		["CommandID"] = 1,
+		["FaceParamID"] = 423070,
+		["TableID"] = 21,
+		["ViewCondition"] = 422076,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[43] = { -- Upper Bridge Height -- 鼻梁上部の高さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423071,
+		["TableID"] = 22,
+		["ViewCondition"] = 422078,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[44] = { -- Bridge top Irregularities 1 -- 鼻梁上部の凹凸1
+		["CommandID"] = 1,
+		["FaceParamID"] = 423072,
+		["TableID"] = 23,
+		["ViewCondition"] = 422080,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[45] = { -- Bridge Top Irregularities 2 -- 鼻梁上部の凹凸2
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[46] = { -- Bridge Upper Width -- 鼻梁上部の幅
+		["CommandID"] = 10,
+		["FaceParamID"] = 420021,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[47] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423080,
+		["TableID"] = 31,
+		["ViewCondition"] = 422082,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[48] = { -- -----{Eyebrow Bone -- -----｛眉骨
+		["CommandID"] = 1,
+		["FaceParamID"] = 423081,
+		["TableID"] = 32,
+		["ViewCondition"] = 422084,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[49] = { -- Height of eyebrow Bone -- 眉骨の高さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423082,
+		["TableID"] = 33,
+		["ViewCondition"] = 422086,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[50] = { -- Inner edge of eyebrow bone -- 眉骨の内端
+		["CommandID"] = 1,
+		["FaceParamID"] = 423083,
+		["TableID"] = 34,
+		["ViewCondition"] = 422088,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[51] = { -- The outside edge of the eyebrow bone -- 眉骨の外端
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[52] = { -- ｝----- -- ｝-----
+		["CommandID"] = 10,
+		["FaceParamID"] = 420022,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[53] = { -- -----{Eye -- -----｛眼
+		["CommandID"] = 1,
+		["FaceParamID"] = 423090,
+		["TableID"] = 44,
+		["ViewCondition"] = 422090,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[54] = { -- Eye position -- 眼の位置
+		["CommandID"] = 1,
+		["FaceParamID"] = 423091,
+		["TableID"] = 45,
+		["ViewCondition"] = 422092,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[55] = { -- Eye size -- 眼の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423092,
+		["TableID"] = 46,
+		["ViewCondition"] = 422094,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[56] = { -- Eye inclination -- 眼の傾き
+		["CommandID"] = 1,
+		["FaceParamID"] = 423093,
+		["TableID"] = 47,
+		["ViewCondition"] = 422096,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[57] = { -- Eye spacing -- 眼の間隔
+		["CommandID"] = 1,
+		["FaceParamID"] = 423094,
+		["TableID"] = 48,
+		["ViewCondition"] = 422098,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[58] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423095,
+		["TableID"] = 49,
+		["ViewCondition"] = 422100,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[59] = { -- -----{Nose -- -----｛鼻筋
+		["CommandID"] = 1,
+		["FaceParamID"] = 423096,
+		["TableID"] = 50,
+		["ViewCondition"] = 422102,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[60] = { -- Nose depth -- 鼻筋の深さ
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[61] = { -- Nose length -- 鼻筋の長さ
+		["CommandID"] = 10,
+		["FaceParamID"] = 420023,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[62] = { -- Nose position -- 鼻の位置
+		["CommandID"] = 1,
+		["FaceParamID"] = 423100,
+		["TableID"] = 51,
+		["ViewCondition"] = 422104,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[63] = { -- Nose height -- 鼻先の高さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423101,
+		["TableID"] = 52,
+		["ViewCondition"] = 422106,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[64] = { -- Nose irregularities -- 鼻の凹凸
+		["CommandID"] = 1,
+		["FaceParamID"] = 423102,
+		["TableID"] = 53,
+		["ViewCondition"] = 422108,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[65] = { -- Nose height -- 鼻の高さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423103,
+		["TableID"] = 54,
+		["ViewCondition"] = 422110,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[66] = { -- Nose inclination -- 鼻の傾斜
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[67] = { -- ｝----- -- ｝-----
+		["CommandID"] = 10,
+		["FaceParamID"] = 420024,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[68] = { -- -----{Nose -- -----｛小鼻
+		["CommandID"] = 1,
+		["FaceParamID"] = 423110,
+		["TableID"] = 55,
+		["ViewCondition"] = 422112,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[69] = { -- Nose inclination -- 小鼻の傾斜
+		["CommandID"] = 1,
+		["FaceParamID"] = 423111,
+		["TableID"] = 56,
+		["ViewCondition"] = 422114,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[70] = { -- The size of nose -- 小鼻の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423112,
+		["TableID"] = 57,
+		["ViewCondition"] = 422116,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[71] = { -- Nose width -- 小鼻の幅
+		["CommandID"] = 1,
+		["FaceParamID"] = 423113,
+		["TableID"] = 58,
+		["ViewCondition"] = 422118,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[72] = { -- Size of nostrils -- 鼻孔の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423114,
+		["TableID"] = 59,
+		["ViewCondition"] = 422120,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[73] = { -- ｝----- -- ｝-----
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[74] = { -- -----{Cheek -- -----｛頬
+		["CommandID"] = 10,
+		["FaceParamID"] = 420025,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[75] = { -- Cheek height -- 頬骨の高さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423120,
+		["TableID"] = 61,
+		["ViewCondition"] = 422122,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[76] = { -- Depth of cheek bones -- 頬骨の深さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423121,
+		["TableID"] = 62,
+		["ViewCondition"] = 422124,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[77] = { -- The size of bones -- 頬骨の広さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423122,
+		["TableID"] = 63,
+		["ViewCondition"] = 422126,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[78] = { -- Cheek irregularities -- 頬の凹凸
+		["CommandID"] = 1,
+		["FaceParamID"] = 423123,
+		["TableID"] = 64,
+		["ViewCondition"] = 422128,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[79] = { -- Cheek -- 頬
+		["CommandID"] = 1,
+		["FaceParamID"] = 423124,
+		["TableID"] = 65,
+		["ViewCondition"] = 422130,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[80] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423125,
+		["TableID"] = 66,
+		["ViewCondition"] = 422132,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[81] = { -- -----{Lips -- -----｛唇
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[82] = { -- Lip shape -- 唇の形
+		["CommandID"] = 10,
+		["FaceParamID"] = 420026,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[83] = { -- The expression of the mouth -- 口元の表情
+		["CommandID"] = 1,
+		["FaceParamID"] = 423130,
+		["TableID"] = 67,
+		["ViewCondition"] = 422134,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[84] = { -- Lip bulge -- 唇の膨らみ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423131,
+		["TableID"] = 68,
+		["ViewCondition"] = 422136,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[85] = { -- Lip size -- 唇の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423132,
+		["TableID"] = 69,
+		["ViewCondition"] = 422138,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[86] = { -- Lip irregularities -- 唇の凹凸
+		["CommandID"] = 1,
+		["FaceParamID"] = 423133,
+		["TableID"] = 70,
+		["ViewCondition"] = 422140,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[87] = { -- Lip thickness -- 唇の厚さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423134,
+		["TableID"] = 71,
+		["ViewCondition"] = 422142,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[88] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423135,
+		["TableID"] = 72,
+		["ViewCondition"] = 422144,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[89] = { -- -----{Mouth -- -----｛口
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[90] = { -- Mouth irregularities -- 口の凹凸
+		["CommandID"] = 10,
+		["FaceParamID"] = 420027,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[91] = { -- Mouth inclination -- 口の傾き
+		["CommandID"] = 1,
+		["FaceParamID"] = 423140,
+		["TableID"] = 76,
+		["ViewCondition"] = 422146,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[92] = { -- Mating -- かみ合わせ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423141,
+		["TableID"] = 77,
+		["ViewCondition"] = 422148,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[93] = { -- Mouth position -- 口の位置
+		["CommandID"] = 1,
+		["FaceParamID"] = 423142,
+		["TableID"] = 78,
+		["ViewCondition"] = 422150,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[94] = { -- Mouth width -- 口の幅
+		["CommandID"] = 1,
+		["FaceParamID"] = 423143,
+		["TableID"] = 79,
+		["ViewCondition"] = 422152,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[95] = { -- Distance from mouth to jaw -- 口から顎先の距離
+		["CommandID"] = 1,
+		["FaceParamID"] = 423144,
+		["TableID"] = 80,
+		["ViewCondition"] = 422154,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[96] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423145,
+		["TableID"] = 81,
+		["ViewCondition"] = 422156,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[97] = { -- -----{mandible -- -----｛下顎
+		["CommandID"] = 1,
+		["FaceParamID"] = 423146,
+		["TableID"] = 82,
+		["ViewCondition"] = 422158,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[98] = { -- Before and after the jaw tip -- 顎先端の前後
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[99] = { -- Length of jaw tip -- 顎先の長さ
+		["CommandID"] = 10,
+		["FaceParamID"] = 420028,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[100] = { -- Sticking out of the jaw tip -- 顎先の突き出し
+		["CommandID"] = 1,
+		["FaceParamID"] = 423150,
+		["TableID"] = 83,
+		["ViewCondition"] = 422160,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[101] = { -- Jaw Tip Depth -- 顎先の深さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423151,
+		["TableID"] = 84,
+		["ViewCondition"] = 422162,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[102] = { -- Jaw Tip Size -- 顎先の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423152,
+		["TableID"] = 85,
+		["ViewCondition"] = 422164,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[103] = { -- Jaw Tip Height -- 顎先の高さ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423153,
+		["TableID"] = 86,
+		["ViewCondition"] = 422166,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[104] = { -- Width of jaw tip -- 顎先の広さ
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[105] = { -- ｝----- -- ｝-----
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[106] = { -- -----{Maxillary -- -----｛上顎
+		["CommandID"] = 10,
+		["FaceParamID"] = 420015,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[107] = { -- Jaw sticking out -- 顎の突き出し
+		["CommandID"] = 2,
+		["FaceParamID"] = 420029,
+		["TableID"] = 147,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[108] = { -- Jaw width -- 顎の幅
+		["CommandID"] = 3,
+		["FaceParamID"] = 420030,
+		["TableID"] = 103,
+		["ViewCondition"] = 700,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[109] = { -- Lower Jaw -- 顎下部
+		["CommandID"] = 2,
+		["FaceParamID"] = 420031,
+		["TableID"] = 118,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[110] = { -- Jaw Contour -- 顎の輪郭
+		["CommandID"] = 3,
+		["FaceParamID"] = 420032,
+		["TableID"] = 104,
+		["ViewCondition"] = 500,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[111] = { -- ｝----- -- ｝-----
+		["CommandID"] = 2,
+		["FaceParamID"] = 420033,
+		["TableID"] = 121,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[112] = { -- ｝----- -- ｝-----
+		["CommandID"] = 3,
+		["FaceParamID"] = 420034,
+		["TableID"] = 106,
+		["ViewCondition"] = 600,
+		["PreviewMode"] = 1,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[113] = { -- -----{Skin color/Makeup -- -----｛肌色/化粧
+		["CommandID"] = 3,
+		["FaceParamID"] = 420034,
+		["TableID"] = 106,
+		["ViewCondition"] = 620,
+		["PreviewMode"] = 2,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[114] = { -- -----{Eyes -- -----｛目元
+		["CommandID"] = 2,
+		["FaceParamID"] = 420035,
+		["TableID"] = 127,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[115] = { -- Brightness of the eyes -- 目元の明るさ
+		["CommandID"] = 3,
+		["FaceParamID"] = 420036,
+		["TableID"] = 105,
+		["ViewCondition"] = 1100,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[116] = { -- The brightness of the orbital -- 眼窩の明るさ
+		["CommandID"] = 2,
+		["FaceParamID"] = 420037,
+		["TableID"] = 124,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[117] = { -- Eyelid brightness -- まぶたの明るさ
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[118] = { -- Eyelid color -- まぶたの色
+		["CommandID"] = 10,
+		["FaceParamID"] = 420016,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[119] = { -- Eyeliner -- アイライナー
+		["CommandID"] = 3,
+		["FaceParamID"] = 420038,
+		["TableID"] = 143,
+		["ViewCondition"] = 1000,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[120] = { -- Eye shadow -- アイシャドー
+		["CommandID"] = 2,
+		["FaceParamID"] = 420039,
+		["TableID"] = 144,
+		["ViewCondition"] = 200,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[121] = { -- ｝----- -- ｝-----
+		["CommandID"] = 3,
+		["FaceParamID"] = 420040,
+		["TableID"] = 102,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[122] = { -- -----{Lipstick -- -----｛口紅
+		["CommandID"] = 2,
+		["FaceParamID"] = 420041,
+		["TableID"] = 115,
+		["ViewCondition"] = 200,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[123] = { -- Lipstick One -- 口紅１
+		["CommandID"] = 3,
+		["FaceParamID"] = 420042,
+		["TableID"] = 101,
+		["ViewCondition"] = 400,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[124] = { -- Lipstick 2 -- 口紅２
+		["CommandID"] = 2,
+		["FaceParamID"] = 420043,
+		["TableID"] = 112,
+		["ViewCondition"] = 200,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[125] = { -- ｝----- -- ｝-----
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[126] = { -- ｝----- -- ｝-----
+		["CommandID"] = 10,
+		["FaceParamID"] = 420051,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[127] = { -- -----{hair/eyebrow/beard/Eyelash -- -----｛髪/眉/髭/まつげ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423030,
+		["TableID"] = 38,
+		["ViewCondition"] = 422036,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[128] = { -- Hair/eyebrow/Beard color -- 髪/眉/髭色
+		["CommandID"] = 1,
+		["FaceParamID"] = 423031,
+		["TableID"] = 39,
+		["ViewCondition"] = 422038,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[129] = { -- Hair -- 髪
+		["CommandID"] = 1,
+		["FaceParamID"] = 423032,
+		["TableID"] = 40,
+		["ViewCondition"] = 422040,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[130] = { -- Hair Color -- 髪色
+		["CommandID"] = 1,
+		["FaceParamID"] = 423033,
+		["TableID"] = 41,
+		["ViewCondition"] = 422042,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[131] = { -- Eyebrows -- 眉
+		["CommandID"] = 1,
+		["FaceParamID"] = 423034,
+		["TableID"] = 42,
+		["ViewCondition"] = 422044,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[132] = { -- Eyebrow Color -- 眉色
+		["CommandID"] = 1,
+		["FaceParamID"] = 423035,
+		["TableID"] = 43,
+		["ViewCondition"] = 422046,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[133] = { -- Beard -- 髭
+		["CommandID"] = 1,
+		["FaceParamID"] = 423040,
+		["TableID"] = 74,
+		["ViewCondition"] = 422048,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[134] = { -- Beard -- 髭
+		["CommandID"] = 1,
+		["FaceParamID"] = 423041,
+		["TableID"] = 75,
+		["ViewCondition"] = 422050,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[135] = { -- Beard Color -- 髭色
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[136] = { -- Eyelashes -- まつげ
+		["CommandID"] = 10,
+		["FaceParamID"] = 420017,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[137] = { -- Eyelash Color -- まつげ色
+		["CommandID"] = 3,
+		["FaceParamID"] = 420044,
+		["TableID"] = 108,
+		["ViewCondition"] = 800,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[138] = { -- ｝----- -- ｝-----
+		["CommandID"] = 2,
+		["FaceParamID"] = 420045,
+		["TableID"] = 133,
+		["ViewCondition"] = 500,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[139] = { -- -----Hitomi -- -----｛瞳
+		["CommandID"] = 10,
+		["FaceParamID"] = 420046,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[140] = { -- The size of both eyes -- 両瞳の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423160,
+		["TableID"] = 151,
+		["ViewCondition"] = 422168,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[141] = { -- The color of both eyes -- 両瞳の色
+		["CommandID"] = 1,
+		["FaceParamID"] = 423161,
+		["TableID"] = 150,
+		["ViewCondition"] = 422170,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[142] = { -- The size of the right pupil -- 右瞳の大きさ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423162,
+		["TableID"] = 152,
+		["ViewCondition"] = 422172,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[143] = { -- Right eye color -- 右瞳の色
+		["CommandID"] = 1,
+		["FaceParamID"] = 423163,
+		["TableID"] = 153,
+		["ViewCondition"] = 422174,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[144] = { -- The size of the left pupil -- 左瞳の大きさ
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[145] = { -- Left eye color -- 左瞳の色
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[146] = { -- ｝----- -- ｝-----
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[147] = { -- -----{tattoo/bruise/glasses -- -----｛入れ墨/痣/メガネ
+		["CommandID"] = 2,
+		["FaceParamID"] = 420004,
+		["TableID"] = 109,
+		["ViewCondition"] = 100,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[148] = { -- Tattoos/Bruise -- 入れ墨/痣
+		["CommandID"] = 10,
+		["FaceParamID"] = 420005,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 3,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[149] = { -- Tattoo/Bruise Color -- 入れ墨/痣の色
+		["CommandID"] = 1,
+		["FaceParamID"] = 423010,
+		["TableID"] = 8,
+		["ViewCondition"] = 422010,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[150] = { -- -----{tattoo/bruise adjustment -- -----｛入れ墨/痣の調整
+		["CommandID"] = 1,
+		["FaceParamID"] = 423011,
+		["TableID"] = 9,
+		["ViewCondition"] = 422012,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[151] = { -- Position (up and down) -- 位置（上下）
+		["CommandID"] = 1,
+		["FaceParamID"] = 423012,
+		["TableID"] = 10,
+		["ViewCondition"] = 422014,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[152] = { -- Position (left and right) -- 位置（左右）
+		["CommandID"] = 1,
+		["FaceParamID"] = 423013,
+		["TableID"] = 11,
+		["ViewCondition"] = 422016,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[153] = { -- Angle -- 角度
+		["CommandID"] = 1,
+		["FaceParamID"] = 423017,
+		["TableID"] = 7,
+		["ViewCondition"] = 422018,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[154] = { -- Zoom Rate -- 拡大率
+		["CommandID"] = 1,
+		["FaceParamID"] = 423014,
+		["TableID"] = 12,
+		["ViewCondition"] = 422020,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[155] = { -- ｝----- -- ｝-----
+		["CommandID"] = 1,
+		["FaceParamID"] = 423015,
+		["TableID"] = 13,
+		["ViewCondition"] = 422022,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[156] = { -- Glasses -- メガネ
+		["CommandID"] = 1,
+		["FaceParamID"] = 423016,
+		["TableID"] = 60,
+		["ViewCondition"] = 422024,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[157] = { -- Glasses color -- メガネ色
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[158] = { -- ｝----- -- ｝-----
+		["CommandID"] = 10,
+		["FaceParamID"] = 420007,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 3,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[159] = { -- ｝----- -- ｝-----
+		["CommandID"] = 12,
+		["FaceParamID"] = 420049,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[160] = { -- Save Favorites -- お気に入り保存
+		["CommandID"] = 10,
+		["FaceParamID"] = 420011,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[161] = { -- Favorites Import -- お気に入り読み込み
+		["CommandID"] = 1,
+		["FaceParamID"] = 423020,
+		["TableID"] = 96,
+		["ViewCondition"] = 422030,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[162] = { -- Initialize -- 初期化
+		["CommandID"] = 1,
+		["FaceParamID"] = 423021,
+		["TableID"] = 97,
+		["ViewCondition"] = 422032,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[163] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423022,
+		["TableID"] = 99,
+		["ViewCondition"] = 422034,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[164] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[165] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420012,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[166] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420018,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[167] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423050,
+		["TableID"] = 0,
+		["ViewCondition"] = 422052,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[168] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423051,
+		["TableID"] = 1,
+		["ViewCondition"] = 422054,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[169] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423052,
+		["TableID"] = 3,
+		["ViewCondition"] = 422056,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[170] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423053,
+		["TableID"] = 4,
+		["ViewCondition"] = 422058,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[171] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423054,
+		["TableID"] = 5,
+		["ViewCondition"] = 422060,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[172] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423055,
+		["TableID"] = 6,
+		["ViewCondition"] = 422062,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[173] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[174] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420019,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[175] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423060,
+		["TableID"] = 15,
+		["ViewCondition"] = 422064,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[176] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423061,
+		["TableID"] = 16,
+		["ViewCondition"] = 422066,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[177] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423062,
+		["TableID"] = 17,
+		["ViewCondition"] = 422068,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[178] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423063,
+		["TableID"] = 18,
+		["ViewCondition"] = 422070,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[179] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423064,
+		["TableID"] = 19,
+		["ViewCondition"] = 422072,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[180] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423065,
+		["TableID"] = 20,
+		["ViewCondition"] = 422074,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[181] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[182] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420020,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[183] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423070,
+		["TableID"] = 21,
+		["ViewCondition"] = 422076,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[184] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423071,
+		["TableID"] = 22,
+		["ViewCondition"] = 422078,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[185] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423072,
+		["TableID"] = 23,
+		["ViewCondition"] = 422080,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[186] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[187] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420021,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[188] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423080,
+		["TableID"] = 31,
+		["ViewCondition"] = 422082,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[189] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423081,
+		["TableID"] = 32,
+		["ViewCondition"] = 422084,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[190] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423082,
+		["TableID"] = 33,
+		["ViewCondition"] = 422086,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[191] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423083,
+		["TableID"] = 34,
+		["ViewCondition"] = 422088,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[192] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[193] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420022,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[194] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423090,
+		["TableID"] = 44,
+		["ViewCondition"] = 422090,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[195] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423091,
+		["TableID"] = 45,
+		["ViewCondition"] = 422092,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[196] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423092,
+		["TableID"] = 46,
+		["ViewCondition"] = 422094,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[197] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423093,
+		["TableID"] = 47,
+		["ViewCondition"] = 422096,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[198] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423094,
+		["TableID"] = 48,
+		["ViewCondition"] = 422098,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[199] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423095,
+		["TableID"] = 49,
+		["ViewCondition"] = 422100,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[200] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423096,
+		["TableID"] = 50,
+		["ViewCondition"] = 422102,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[201] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[202] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420023,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[203] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423100,
+		["TableID"] = 51,
+		["ViewCondition"] = 422104,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[204] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423101,
+		["TableID"] = 52,
+		["ViewCondition"] = 422106,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[205] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423102,
+		["TableID"] = 53,
+		["ViewCondition"] = 422108,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[206] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423103,
+		["TableID"] = 54,
+		["ViewCondition"] = 422110,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[207] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[208] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420024,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[209] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423110,
+		["TableID"] = 55,
+		["ViewCondition"] = 422112,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[210] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423111,
+		["TableID"] = 56,
+		["ViewCondition"] = 422114,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[211] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423112,
+		["TableID"] = 57,
+		["ViewCondition"] = 422116,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[212] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423113,
+		["TableID"] = 58,
+		["ViewCondition"] = 422118,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[213] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423114,
+		["TableID"] = 59,
+		["ViewCondition"] = 422120,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[214] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[215] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420025,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[216] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423120,
+		["TableID"] = 61,
+		["ViewCondition"] = 422122,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[217] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423121,
+		["TableID"] = 62,
+		["ViewCondition"] = 422124,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[218] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423122,
+		["TableID"] = 63,
+		["ViewCondition"] = 422126,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[219] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423123,
+		["TableID"] = 64,
+		["ViewCondition"] = 422128,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[220] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423124,
+		["TableID"] = 65,
+		["ViewCondition"] = 422130,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[221] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423125,
+		["TableID"] = 66,
+		["ViewCondition"] = 422132,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[222] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[223] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420026,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[224] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423130,
+		["TableID"] = 67,
+		["ViewCondition"] = 422134,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[225] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423131,
+		["TableID"] = 68,
+		["ViewCondition"] = 422136,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[226] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423132,
+		["TableID"] = 69,
+		["ViewCondition"] = 422138,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[227] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423133,
+		["TableID"] = 70,
+		["ViewCondition"] = 422140,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[228] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423134,
+		["TableID"] = 71,
+		["ViewCondition"] = 422142,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[229] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423135,
+		["TableID"] = 72,
+		["ViewCondition"] = 422144,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[230] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[231] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420027,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[232] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423140,
+		["TableID"] = 76,
+		["ViewCondition"] = 422146,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[233] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423141,
+		["TableID"] = 77,
+		["ViewCondition"] = 422148,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[234] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423142,
+		["TableID"] = 78,
+		["ViewCondition"] = 422150,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[235] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423143,
+		["TableID"] = 79,
+		["ViewCondition"] = 422152,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[236] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423144,
+		["TableID"] = 80,
+		["ViewCondition"] = 422154,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[237] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423145,
+		["TableID"] = 81,
+		["ViewCondition"] = 422156,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[238] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423146,
+		["TableID"] = 82,
+		["ViewCondition"] = 422158,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[239] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[240] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420028,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[241] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423150,
+		["TableID"] = 83,
+		["ViewCondition"] = 422160,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[242] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423151,
+		["TableID"] = 84,
+		["ViewCondition"] = 422162,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[243] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423152,
+		["TableID"] = 85,
+		["ViewCondition"] = 422164,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[244] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423153,
+		["TableID"] = 86,
+		["ViewCondition"] = 422166,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[245] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[246] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[247] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420015,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[248] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420029,
+		["TableID"] = 147,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[249] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420030,
+		["TableID"] = 103,
+		["ViewCondition"] = 700,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[250] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420031,
+		["TableID"] = 118,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[251] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420032,
+		["TableID"] = 104,
+		["ViewCondition"] = 500,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[252] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420033,
+		["TableID"] = 121,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[253] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420034,
+		["TableID"] = 106,
+		["ViewCondition"] = 600,
+		["PreviewMode"] = 1,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[254] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420034,
+		["TableID"] = 106,
+		["ViewCondition"] = 620,
+		["PreviewMode"] = 2,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[255] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420035,
+		["TableID"] = 127,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[256] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420036,
+		["TableID"] = 105,
+		["ViewCondition"] = 1100,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[257] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420037,
+		["TableID"] = 124,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[258] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[259] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420016,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[260] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420038,
+		["TableID"] = 143,
+		["ViewCondition"] = 1000,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[261] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420039,
+		["TableID"] = 144,
+		["ViewCondition"] = 200,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[262] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420040,
+		["TableID"] = 102,
+		["ViewCondition"] = 300,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[263] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420041,
+		["TableID"] = 115,
+		["ViewCondition"] = 200,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[264] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420042,
+		["TableID"] = 101,
+		["ViewCondition"] = 400,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[265] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420043,
+		["TableID"] = 112,
+		["ViewCondition"] = 200,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[266] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[267] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420051,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[268] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423030,
+		["TableID"] = 38,
+		["ViewCondition"] = 422036,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[269] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423031,
+		["TableID"] = 39,
+		["ViewCondition"] = 422038,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[270] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423032,
+		["TableID"] = 40,
+		["ViewCondition"] = 422040,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[271] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423033,
+		["TableID"] = 41,
+		["ViewCondition"] = 422042,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[272] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423034,
+		["TableID"] = 42,
+		["ViewCondition"] = 422044,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[273] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423035,
+		["TableID"] = 43,
+		["ViewCondition"] = 422046,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[274] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423040,
+		["TableID"] = 74,
+		["ViewCondition"] = 422048,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[275] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423041,
+		["TableID"] = 75,
+		["ViewCondition"] = 422050,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[276] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[277] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420017,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[278] = { -- 
+		["CommandID"] = 3,
+		["FaceParamID"] = 420044,
+		["TableID"] = 108,
+		["ViewCondition"] = 800,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[279] = { -- 
+		["CommandID"] = 2,
+		["FaceParamID"] = 420045,
+		["TableID"] = 133,
+		["ViewCondition"] = 500,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[280] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420046,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[281] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423160,
+		["TableID"] = 151,
+		["ViewCondition"] = 422168,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[282] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423161,
+		["TableID"] = 150,
+		["ViewCondition"] = 422170,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[283] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423162,
+		["TableID"] = 152,
+		["ViewCondition"] = 422172,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[284] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423163,
+		["TableID"] = 153,
+		["ViewCondition"] = 422174,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[285] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[286] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[287] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[288] = { -- 
+		["CommandID"] = 10,
+		["FaceParamID"] = 420005,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 4,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[289] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423010,
+		["TableID"] = 8,
+		["ViewCondition"] = 422010,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[290] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423011,
+		["TableID"] = 9,
+		["ViewCondition"] = 422012,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[291] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423012,
+		["TableID"] = 10,
+		["ViewCondition"] = 422014,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[292] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423013,
+		["TableID"] = 11,
+		["ViewCondition"] = 422016,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[293] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423017,
+		["TableID"] = 7,
+		["ViewCondition"] = 422018,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[294] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423014,
+		["TableID"] = 12,
+		["ViewCondition"] = 422020,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[295] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423015,
+		["TableID"] = 13,
+		["ViewCondition"] = 422022,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[296] = { -- 
+		["CommandID"] = 1,
+		["FaceParamID"] = 423016,
+		["TableID"] = 60,
+		["ViewCondition"] = 422024,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[297] = { -- 
+		["CommandID"] = 11,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[298] = { -- 
+		["CommandID"] = 15,
+		["FaceParamID"] = 420008,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[299] = { -- 
+		["CommandID"] = 14,
+		["FaceParamID"] = 420009,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 2,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[300] = { -- 
+		["CommandID"] = 100,
+		["FaceParamID"] = 420500,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 1,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[301] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[302] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[303] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[304] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[305] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[306] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[307] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[308] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[309] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[310] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[311] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[312] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[313] = { -- 
+		["CommandID"] = 0,
+		["FaceParamID"] = 0,
+		["TableID"] = 0,
+		["ViewCondition"] = 0,
+		["PreviewMode"] = 0,
+		["pad1"] = "[0|0|0]",
+		["MenuType"] = 0,
+		["pad2"] = "[0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

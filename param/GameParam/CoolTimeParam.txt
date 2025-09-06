@@ -1,0 +1,402 @@
+local CoolTimeParam = {
+	[101] = { -- 乱入 レベル1
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[102] = { -- 乱入 レベル2
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[103] = { -- 乱入 レベル3
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[104] = { -- 乱入 レベル4
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[105] = { -- 乱入 レベル5
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[106] = { -- 乱入 レベル6
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[107] = { -- 乱入 レベル7
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[108] = { -- 乱入 レベル8
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[109] = { -- 乱入 レベル9
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[110] = { -- 乱入 レベル10
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[201] = { -- 盗賊団 レベル1
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[202] = { -- 盗賊団 レベル2
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[203] = { -- 盗賊団 レベル3
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[204] = { -- 盗賊団 レベル4
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[205] = { -- 盗賊団 レベル5
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[206] = { -- 盗賊団 レベル6
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[207] = { -- 盗賊団 レベル7
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[208] = { -- 盗賊団 レベル8
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[209] = { -- 盗賊団 レベル9
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[210] = { -- 盗賊団 レベル10
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[301] = { -- 王母弟 レベル1
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[302] = { -- 王母弟 レベル2
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[303] = { -- 王母弟 レベル3
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[304] = { -- 王母弟 レベル4
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[305] = { -- 王母弟 レベル5
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[306] = { -- 王母弟 レベル6
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[307] = { -- 王母弟 レベル7
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[308] = { -- 王母弟 レベル8
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[309] = { -- 王母弟 レベル9
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[310] = { -- 王母弟 レベル10
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[401] = { -- ニトの招待状 レベル1
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[402] = { -- ニトの招待状 レベル2
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[403] = { -- ニトの招待状 レベル3
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[404] = { -- ニトの招待状 レベル4
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[405] = { -- ニトの招待状 レベル5
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[406] = { -- ニトの招待状 レベル6
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[407] = { -- ニトの招待状 レベル7
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[408] = { -- ニトの招待状 レベル8
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[409] = { -- ニトの招待状 レベル9
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	},
+	[410] = { -- ニトの招待状 レベル10
+		["limitationTime_0"] = 600,
+		["observationTime_0"] = 450,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 600,
+		["observationTime_2"] = 450,
+		["limitationTime_3"] = 600,
+		["observationTime_3"] = 450
+	}
+}

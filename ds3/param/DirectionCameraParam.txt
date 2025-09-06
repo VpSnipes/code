@@ -1,0 +1,26 @@
+local DirectionCameraParam = {
+	[80] = { -- Front unprotected directing camera -- 前面無防備演出カメラ
+		["RumbleState[ON_OFF]"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[81] = { -- Front unprotected production camera (pull out) -- 前面無防備演出カメラ（引き抜き）
+		["RumbleState[ON_OFF]"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[82] = { -- Front unprotected production camera (for mallet thrown) -- 前面無防備演出カメラ（槌たたきつけ用）
+		["RumbleState[ON_OFF]"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[83] = { -- Front unprotected production camera (for large sword) -- 前面無防備演出カメラ（大剣用）
+		["RumbleState[ON_OFF]"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[90] = { -- Rear unprotected directing camera -- 背面無防備演出カメラ
+		["RumbleState[ON_OFF]"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[92] = { -- Rear unprotected directing camera (for Mallet) -- 背面無防備演出カメラ（槌用）
+		["RumbleState[ON_OFF]"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

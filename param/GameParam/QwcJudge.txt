@@ -1,0 +1,732 @@
+local QwcJudge = {
+	[0] = { -- テスト用
+		["pcJudgeUnderWB"] = 0,
+		["pcJudgeTopWB"] = 0,
+		["pcJudgeUnderLR"] = 0,
+		["pcJudgeTopLR"] = 0,
+		["areaJudgeUnderWB"] = 0,
+		["areaJudgeTopWB"] = 0,
+		["areaJudgeUnderLR"] = 0,
+		["areaJudgeTopLR"] = 0
+	},
+	[1000] = { -- 敵が強くなる（LV1）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -50,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1001] = { -- 敵が強くなる（LV2）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1002] = { -- 敵が強くなる（LV3）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1100] = { -- 敵が弱くなる（LV1）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 50,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1101] = { -- 敵が弱くなる（LV2）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 100,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1102] = { -- 敵が弱くなる（LV3）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1103] = { -- 敵のエリア変化を解除する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -49,
+		["areaJudgeTopWB"] = 49,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1200] = { -- 手に入るソウルも増える（LV1）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -50,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1201] = { -- 手に入るソウルも増える（LV2）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1202] = { -- 手に入るソウルも増える（LV3）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1300] = { -- 手に入るソウルも減る（LV1）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 50,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1301] = { -- 手に入るソウルも減る（LV2）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 100,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1302] = { -- 手に入るソウルも減る（LV3）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1400] = { -- 敵の落とすアイテムが変化する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1500] = { -- グレイゴーストが強くなる（LV1）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 100,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1501] = { -- グレイゴーストが強くなる（LV2）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1600] = { -- グレイゴーストが弱くなる（LV1）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1601] = { -- グレイゴーストが弱くなる（LV2）↓
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1602] = { -- グレイゴーストのエリア変化を解除する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -49,
+		["areaJudgeTopWB"] = 49,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1700] = { -- ブラックゴーストが強くなる（LV1）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1701] = { -- ブラックゴーストが強くなる（LV2）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1702] = { -- ブラックゴーストのエリア変化を解除する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -49,
+		["areaJudgeTopWB"] = 49,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1800] = { -- マルチのホワイトゴーストが強くなる（LV1）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 100,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1801] = { -- マルチのホワイトゴーストが強くなる（LV2）↑
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1802] = { -- マルチのホワイトゴーストのエリア変化を解除する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -49,
+		["areaJudgeTopWB"] = 49,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1900] = { -- 追加宝死体が登場する（LV1）
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 100,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[1901] = { -- 追加宝死体が登場する（LV2）
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2000] = { -- グレイゴーストが強くなる（LV1）
+		["pcJudgeUnderWB"] = 100,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2001] = { -- グレイゴーストが強くなる（LV2）
+		["pcJudgeUnderWB"] = 180,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2100] = { -- グレイゴーストが弱くなる（LV1）
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = -100,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2101] = { -- グレイゴーストが弱くなる（LV2）
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = -180,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2102] = { -- グレイゴーストのプレイヤー変化を解除する
+		["pcJudgeUnderWB"] = -49,
+		["pcJudgeTopWB"] = 49,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2200] = { -- ブラックゴーストが強くなる（LV1）
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = -100,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2201] = { -- ブラックゴーストが強くなる（LV2）
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = -180,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2202] = { -- ブラックゴーストのプレイヤー変化を解除する
+		["pcJudgeUnderWB"] = -49,
+		["pcJudgeTopWB"] = 49,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2300] = { -- マルチのホワイトゴーストが強くなる（LV1）
+		["pcJudgeUnderWB"] = 100,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2301] = { -- マルチのホワイトゴーストが強くなる（LV2）
+		["pcJudgeUnderWB"] = 180,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[2302] = { -- マルチのホワイトゴーストのプレイヤー変化を解除する
+		["pcJudgeUnderWB"] = -49,
+		["pcJudgeTopWB"] = 49,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[10100] = { -- 聖者ウルベインが冷たくなる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = -100,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[10200] = { -- 神の信徒その2が冷たくなる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = -100,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[10300] = { -- 賢者ロガーンが冷たくなる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = 100,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[10400] = { -- 魔術の徒が冷たくなる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = 100,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[10500] = { -- 要人が指輪をあげたくなる
+		["pcJudgeUnderWB"] = 180,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[10600] = { -- メフィストフェレスが登場したくなる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = -180,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[20100] = { -- 敵ブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[20200] = { -- 鉱石の精霊が登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[20300] = { -- 断罪者ミラルダのブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -180,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[20400] = { -- 飛竜がいなくなっている
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[20500] = { -- 断罪者ミラルダが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[20600] = { -- 処刑場の扉が開いている
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[30100] = { -- 敵ブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[30110] = { -- 鉱石の精霊が登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[30120] = { -- マスターサツキのブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -180,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[30130] = { -- マスターサツキが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[30140] = { -- 「誠」の宝死体が取得可能になる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[40100] = { -- 敵ブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[40110] = { -- 鉱石の精霊が登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[40120] = { -- ヴィライデルのブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -180,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[40130] = { -- ガレキが消える
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[40140] = { -- 牢城２階の鍵出現
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 100,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[40150] = { -- 鉄の板出現
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[50100] = { -- 敵ブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[50110] = { -- 鉱石の精霊が登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[50120] = { -- セレンのブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -180,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[50130] = { -- セレンが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[50140] = { -- ゴールドランのブラックゴースト登場
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[50150] = { -- 不浄梯子
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 150,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[60100] = { -- 敵ブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -100,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[60110] = { -- 鉱石の精霊が登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -150,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[60120] = { -- 放浪者ハーフハンドのブラックゴーストが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = -200,
+		["areaJudgeTopWB"] = -180,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[60130] = { -- 放浪者ハーフハンドが登場する
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	},
+	[60140] = { -- 固定宝竜骨砕きの場所に行けるようになる
+		["pcJudgeUnderWB"] = -200,
+		["pcJudgeTopWB"] = 200,
+		["pcJudgeUnderLR"] = -200,
+		["pcJudgeTopLR"] = 200,
+		["areaJudgeUnderWB"] = 180,
+		["areaJudgeTopWB"] = 200,
+		["areaJudgeUnderLR"] = -200,
+		["areaJudgeTopLR"] = 200
+	}
+}

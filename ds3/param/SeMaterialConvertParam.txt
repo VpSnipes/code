@@ -1,0 +1,308 @@
+local SeMaterialConvertParam = {
+	[1] = { -- Cobblestone -- 石畳
+		["Material_Id"] = 1
+	},
+	[2] = { -- Stone -- 石
+		["Material_Id"] = 2
+	},
+	[3] = { -- Soil -- 土
+		["Material_Id"] = 3
+	},
+	[4] = { -- Wood -- 木材
+		["Material_Id"] = 4
+	},
+	[5] = { -- Grassland -- 草地
+		["Material_Id"] = 5
+	},
+	[6] = { -- Gravel -- 砂利
+		["Material_Id"] = 6
+	},
+	[7] = { -- 
+		["Material_Id"] = 7
+	},
+	[8] = { -- Trees -- 樹木
+		["Material_Id"] = 8
+	},
+	[9] = { -- Swamp -- 沼
+		["Material_Id"] = 9
+	},
+	[10] = { -- Nest -- 巣
+		["Material_Id"] = 10
+	},
+	[11] = { -- Iron -- 鉄
+		["Material_Id"] = 11
+	},
+	[12] = { -- Flesh -- 血肉
+		["Material_Id"] = 12
+	},
+	[13] = { -- Sand -- 砂
+		["Material_Id"] = 13
+	},
+	[14] = { -- Bone -- 骨
+		["Material_Id"] = 14
+	},
+	[15] = { -- Ash -- 灰
+		["Material_Id"] = 15
+	},
+	[16] = { -- Roof Tiles -- 屋根瓦
+		["Material_Id"] = 16
+	},
+	[17] = { -- Cloth -- 布
+		["Material_Id"] = 17
+	},
+	[18] = { -- Fallen leaves -- 落ち葉
+		["Material_Id"] = 18
+	},
+	[19] = { -- Bell -- 鐘
+		["Material_Id"] = 19
+	},
+	[20] = { -- Water (Puddle) -- 水（水溜り程度）
+		["Material_Id"] = 20
+	},
+	[21] = { -- Water (ankle level) -- 水（足首程度）
+		["Material_Id"] = 21
+	},
+	[22] = { -- Water (knee) -- 水（膝下）
+		["Material_Id"] = 22
+	},
+	[23] = { -- Poison Swamp (shallow) -- 毒沼（浅い）
+		["Material_Id"] = 23
+	},
+	[24] = { -- Poison Swamp (deep) -- 毒沼（深い）
+		["Material_Id"] = 24
+	},
+	[25] = { -- Poison Swamp (knee) -- 毒沼（膝下）
+		["Material_Id"] = 25
+	},
+	[26] = { -- Poison Swamp (about puddle) -- 毒沼（水溜まり程度）
+		["Material_Id"] = 26
+	},
+	[27] = { -- Water (waist or more) -- 水（腰以上）
+		["Material_Id"] = 27
+	},
+	[28] = { -- Carpet -- 絨毯
+		["Material_Id"] = 28
+	},
+	[29] = { -- Without -- なし
+		["Material_Id"] = 29
+	},
+	[30] = { -- Caries -- 蝕
+		["Material_Id"] = 30
+	},
+	[31] = { -- God Grave Net -- 神墓ネット
+		["Material_Id"] = 31
+	},
+	[32] = { -- 
+		["Material_Id"] = 32
+	},
+	[33] = { -- 
+		["Material_Id"] = 33
+	},
+	[34] = { -- 
+		["Material_Id"] = 34
+	},
+	[35] = { -- 
+		["Material_Id"] = 35
+	},
+	[36] = { -- 
+		["Material_Id"] = 36
+	},
+	[37] = { -- 
+		["Material_Id"] = 37
+	},
+	[38] = { -- 
+		["Material_Id"] = 38
+	},
+	[39] = { -- 
+		["Material_Id"] = 39
+	},
+	[40] = { -- 
+		["Material_Id"] = 40
+	},
+	[41] = { -- 
+		["Material_Id"] = 41
+	},
+	[42] = { -- 
+		["Material_Id"] = 42
+	},
+	[43] = { -- 
+		["Material_Id"] = 43
+	},
+	[44] = { -- 
+		["Material_Id"] = 44
+	},
+	[45] = { -- 
+		["Material_Id"] = 45
+	},
+	[46] = { -- 
+		["Material_Id"] = 46
+	},
+	[47] = { -- 
+		["Material_Id"] = 47
+	},
+	[48] = { -- 
+		["Material_Id"] = 48
+	},
+	[49] = { -- 
+		["Material_Id"] = 49
+	},
+	[100] = { -- Weapon Iron -- 武器鉄
+		["Material_Id"] = 50
+	},
+	[101] = { -- Wax -- 蝋
+		["Material_Id"] = 51
+	},
+	[102] = { -- Weapon tree -- 武器木
+		["Material_Id"] = 52
+	},
+	[103] = { -- Weapon meat -- 武器肉
+		["Material_Id"] = 53
+	},
+	[104] = { -- Shield Iron -- 盾鉄
+		["Material_Id"] = 54
+	},
+	[105] = { -- Shield Tree -- 盾木
+		["Material_Id"] = 55
+	},
+	[106] = { -- Iron -- 鉄
+		["Material_Id"] = 56
+	},
+	[107] = { -- Bugs -- 虫
+		["Material_Id"] = 94
+	},
+	[108] = { -- Armor Leather -- 鎧革
+		["Material_Id"] = 58
+	},
+	[109] = { -- Meat -- 肉
+		["Material_Id"] = 59
+	},
+	[110] = { -- Flesh _ Weakness -- 肉_弱点
+		["Material_Id"] = 60
+	},
+	[111] = { -- Dragon Meat -- 竜肉
+		["Material_Id"] = 60
+	},
+	[112] = { -- Heavy Iron -- 重鉄
+		["Material_Id"] = 62
+	},
+	[113] = { -- Cloth -- 布
+		["Material_Id"] = 63
+	},
+	[114] = { -- Humanity -- 人間性
+		["Material_Id"] = 64
+	},
+	[115] = { -- Hair -- 毛
+		["Material_Id"] = 65
+	},
+	[116] = { -- Soft Stone -- 石（軟）
+		["Material_Id"] = 66
+	},
+	[117] = { -- Feathers -- 羽
+		["Material_Id"] = 67
+	},
+	[118] = { -- Carrion -- 腐肉
+		["Material_Id"] = 68
+	},
+	[119] = { -- Ash -- 灰
+		["Material_Id"] = 69
+	},
+	[120] = { -- Lava -- 溶岩
+		["Material_Id"] = 70
+	},
+	[121] = { -- Evil -- 死霊
+		["Material_Id"] = 71
+	},
+	[122] = { -- Crystal -- 結晶
+		["Material_Id"] = 72
+	},
+	[123] = { -- Liquid -- 液体
+		["Material_Id"] = 95
+	},
+	[124] = { -- Bone -- 骨
+		["Material_Id"] = 74
+	},
+	[125] = { -- Flame -- 炎
+		["Material_Id"] = 75
+	},
+	[126] = { -- Rock -- 岩
+		["Material_Id"] = 76
+	},
+	[127] = { -- Shield Stone -- 盾石
+		["Material_Id"] = 77
+	},
+	[128] = { -- Tree -- 木
+		["Material_Id"] = 78
+	},
+	[129] = { -- Heavy Iron Shield -- 盾重鉄
+		["Material_Id"] = 79
+	},
+	[130] = { -- Ghost White -- ゴーストホワイト
+		["Material_Id"] = 80
+	},
+	[131] = { -- Ghost Black -- ゴーストブラック
+		["Material_Id"] = 80
+	},
+	[132] = { -- Ghost Enemy White -- ゴースト敵ホワイト
+		["Material_Id"] = 80
+	},
+	[133] = { -- Ghost Enemy Black -- ゴースト敵ブラック
+		["Material_Id"] = 80
+	},
+	[134] = { -- Drool -- よだれ
+		["Material_Id"] = 84
+	},
+	[135] = { -- Ghost White (for guard) -- ゴーストホワイト(ガード時用)
+		["Material_Id"] = 85
+	},
+	[136] = { -- Ghost Black (for guard) -- ゴーストブラック(ガード時用)
+		["Material_Id"] = 85
+	},
+	[137] = { -- Ghost Enemy White (for guard) -- ゴースト敵ホワイト(ガード時用)
+		["Material_Id"] = 85
+	},
+	[138] = { -- Ghost Enemy Black (for guard) -- ゴースト敵ブラック(ガード時用)
+		["Material_Id"] = 85
+	},
+	[139] = { -- Without -- なし
+		["Material_Id"] = 89
+	},
+	[140] = { -- Penetration -- 眼光
+		["Material_Id"] = 90
+	},
+	[141] = { -- Caries -- 蝕
+		["Material_Id"] = 91
+	},
+	[142] = { -- Maggots -- 蛆
+		["Material_Id"] = 92
+	},
+	[143] = { -- Charcoal -- 炭
+		["Material_Id"] = 93
+	},
+	[144] = { -- Kusari Katabira -- くさりかたびら
+		["Material_Id"] = 57
+	},
+	[145] = { -- Fluid -- 体液
+		["Material_Id"] = 95
+	},
+	[146] = { -- Meat (Live) -- 肉（生者）
+		["Material_Id"] = 59
+	},
+	[147] = { -- Meat (raw) _ Weakness -- 肉（生者）_弱点
+		["Material_Id"] = 60
+	},
+	[148] = { -- Caries weakness -- 蝕_弱点
+		["Material_Id"] = 98
+	},
+	[149] = { -- 
+		["Material_Id"] = 61
+	},
+	[150] = { -- 
+		["Material_Id"] = 81
+	},
+	[151] = { -- 
+		["Material_Id"] = 82
+	},
+	[201] = { -- 
+		["Material_Id"] = 0
+	}
+}

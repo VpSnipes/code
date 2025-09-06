@@ -1,0 +1,268 @@
+local MultiPlayCorrectionParam = {
+	[0] = { -- Do not erase -- 消すべからず
+		["CorrectionVal0"] = 10,
+		["CorrectionVal1"] = 20,
+		["CorrectionVal2"] = 30,
+		["CorrectionVal3"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[10] = { -- Test Data 2 -- テストデータ2
+		["CorrectionVal0"] = 100,
+		["CorrectionVal1"] = 200,
+		["CorrectionVal2"] = 300,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[100] = { -- Super Ability -- ザコ
+		["CorrectionVal0"] = 140001,
+		["CorrectionVal1"] = 140002,
+		["CorrectionVal2"] = 140003,
+		["CorrectionVal3"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[200] = { -- Formidable -- 強敵
+		["CorrectionVal0"] = 140101,
+		["CorrectionVal1"] = 140102,
+		["CorrectionVal2"] = 140103,
+		["CorrectionVal3"] = 1,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[300] = { -- Boss -- ボス
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[301] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[302] = { -- 
+		["CorrectionVal0"] = 140311,
+		["CorrectionVal1"] = 140312,
+		["CorrectionVal2"] = 140313,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[303] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[304] = { -- 
+		["CorrectionVal0"] = 140231,
+		["CorrectionVal1"] = 140232,
+		["CorrectionVal2"] = 140233,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[305] = { -- 
+		["CorrectionVal0"] = 140301,
+		["CorrectionVal1"] = 140302,
+		["CorrectionVal2"] = 140303,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[306] = { -- 
+		["CorrectionVal0"] = 140291,
+		["CorrectionVal1"] = 140292,
+		["CorrectionVal2"] = 140293,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[307] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[308] = { -- 
+		["CorrectionVal0"] = 140251,
+		["CorrectionVal1"] = 140252,
+		["CorrectionVal2"] = 140253,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[309] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[310] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[311] = { -- 
+		["CorrectionVal0"] = 140211,
+		["CorrectionVal1"] = 140212,
+		["CorrectionVal2"] = 140213,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[312] = { -- 
+		["CorrectionVal0"] = 140331,
+		["CorrectionVal1"] = 140332,
+		["CorrectionVal2"] = 140333,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[313] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[314] = { -- 
+		["CorrectionVal0"] = 140261,
+		["CorrectionVal1"] = 140262,
+		["CorrectionVal2"] = 140263,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[315] = { -- 
+		["CorrectionVal0"] = 140271,
+		["CorrectionVal1"] = 140272,
+		["CorrectionVal2"] = 140273,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[316] = { -- 
+		["CorrectionVal0"] = 140281,
+		["CorrectionVal1"] = 140282,
+		["CorrectionVal2"] = 140283,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[317] = { -- 
+		["CorrectionVal0"] = 140201,
+		["CorrectionVal1"] = 140202,
+		["CorrectionVal2"] = 140203,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[318] = { -- 
+		["CorrectionVal0"] = 140241,
+		["CorrectionVal1"] = 140242,
+		["CorrectionVal2"] = 140243,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[319] = { -- 
+		["CorrectionVal0"] = 140221,
+		["CorrectionVal1"] = 140222,
+		["CorrectionVal2"] = 140223,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[320] = { -- 
+		["CorrectionVal0"] = 140321,
+		["CorrectionVal1"] = 140322,
+		["CorrectionVal2"] = 140323,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[321] = { -- 
+		["CorrectionVal0"] = 140341,
+		["CorrectionVal1"] = 140342,
+		["CorrectionVal2"] = 140343,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[322] = { -- 
+		["CorrectionVal0"] = 140351,
+		["CorrectionVal1"] = 140352,
+		["CorrectionVal2"] = 140353,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[323] = { -- 
+		["CorrectionVal0"] = 140361,
+		["CorrectionVal1"] = 140362,
+		["CorrectionVal2"] = 140363,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[330] = { -- 
+		["CorrectionVal0"] = 140381,
+		["CorrectionVal1"] = 140382,
+		["CorrectionVal2"] = 140383,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[331] = { -- 
+		["CorrectionVal0"] = 140371,
+		["CorrectionVal1"] = 140372,
+		["CorrectionVal2"] = 140373,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[332] = { -- 
+		["CorrectionVal0"] = 140391,
+		["CorrectionVal1"] = 140392,
+		["CorrectionVal2"] = 140393,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[333] = { -- 
+		["CorrectionVal0"] = 140401,
+		["CorrectionVal1"] = 140402,
+		["CorrectionVal2"] = 140403,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[334] = { -- 
+		["CorrectionVal0"] = 140411,
+		["CorrectionVal1"] = 140412,
+		["CorrectionVal2"] = 140413,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[335] = { -- 
+		["CorrectionVal0"] = 140421,
+		["CorrectionVal1"] = 140422,
+		["CorrectionVal2"] = 140423,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[336] = { -- 
+		["CorrectionVal0"] = 140431,
+		["CorrectionVal1"] = 140432,
+		["CorrectionVal2"] = 140433,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[337] = { -- 
+		["CorrectionVal0"] = 140441,
+		["CorrectionVal1"] = 140442,
+		["CorrectionVal2"] = 140443,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[338] = { -- 
+		["CorrectionVal0"] = 140451,
+		["CorrectionVal1"] = 140452,
+		["CorrectionVal2"] = 140453,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	},
+	[339] = { -- 
+		["CorrectionVal0"] = 140461,
+		["CorrectionVal1"] = 140462,
+		["CorrectionVal2"] = 140463,
+		["CorrectionVal3"] = 0,
+		["pad1"] = "[0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0]"
+	}
+}

@@ -1,0 +1,402 @@
+local CoolTimeParam = {
+	[101] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[102] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[103] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[104] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[105] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[106] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[107] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[108] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[109] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[110] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[201] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[202] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[203] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[204] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[205] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[206] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[207] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[208] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[209] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[210] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[301] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[302] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 600,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[303] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[304] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[305] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 480,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[306] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[307] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[308] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 300,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[309] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[310] = { -- 
+		["limitationTime_0"] = 900,
+		["observationTime_0"] = 180,
+		["limitationTime_1"] = 600,
+		["observationTime_1"] = 450,
+		["limitationTime_2"] = 300,
+		["observationTime_2"] = 200,
+		["limitationTime_3"] = 0,
+		["observationTime_3"] = 0
+	},
+	[401] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[402] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[403] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[404] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[405] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[406] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[407] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[408] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[409] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	},
+	[410] = { -- 
+		["limitationTime_0"] = 120,
+		["observationTime_0"] = 900,
+		["limitationTime_1"] = 120,
+		["observationTime_1"] = 900,
+		["limitationTime_2"] = 180,
+		["observationTime_2"] = 900,
+		["limitationTime_3"] = 300,
+		["observationTime_3"] = 900
+	}
+}

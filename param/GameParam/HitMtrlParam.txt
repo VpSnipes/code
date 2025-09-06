@@ -1,0 +1,263 @@
+local HitMtrlParam = {
+	[0] = { -- ダミー
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[1] = { -- 石材（屋外）
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[2] = { -- 石材（屋内）
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[3] = { -- 土
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[4] = { -- 木材
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[5] = { -- 草
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[6] = { -- 砂利
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[7] = { -- 雪
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 2,
+		["footEffectDirType"] = 1,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[8] = { -- 氷
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[9] = { -- 鉄
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[10] = { -- 砂
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[11] = { -- 骨
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[12] = { -- 灰
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[14] = { -- 腐敗した木
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[15] = { -- 巨木
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[17] = { -- 雪（あしあとつかない場所用）
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 2,
+		["footEffectDirType"] = 1,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[19] = { -- 水（滑り降り）
+		["aiVolumeRate"] = 3,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 2,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[20] = { -- 水（水溜り程度）
+		["aiVolumeRate"] = 3,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 1,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[21] = { -- 水（足首程度）
+		["aiVolumeRate"] = 3,
+		["spEffectIdOnHit0"] = 4100,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 1,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[22] = { -- 粘液
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 2,
+		["footEffectDirType"] = 1,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[23] = { -- 毒沼
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = 4100,
+		["spEffectIdOnHit1"] = 4020,
+		["footEffectHeightType"] = 1,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[24] = { -- 泥
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = 4100,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 1,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[25] = { -- コールタール
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = 4100,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 2,
+		["footEffectDirType"] = 1,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[26] = { -- キメラ沼
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 1,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[27] = { -- 溶岩
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = 4030,
+		["spEffectIdOnHit1"] = 4031,
+		["footEffectHeightType"] = 1,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 1,
+		["pad0"] = "[0|0|0]"
+	},
+	[28] = { -- 絨毯
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[29] = { -- 空データ何も出ない用
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[34] = { -- 木材
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	},
+	[40] = { -- ドボンSFX用
+		["aiVolumeRate"] = 1,
+		["spEffectIdOnHit0"] = -1,
+		["spEffectIdOnHit1"] = -1,
+		["footEffectHeightType"] = 0,
+		["footEffectDirType"] = 0,
+		["floorHeightType"] = 0,
+		["pad0"] = "[0|0|0]"
+	}
+}

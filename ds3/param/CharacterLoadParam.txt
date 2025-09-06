@@ -1,0 +1,1269 @@
+local CharacterLoadParam = {
+	[0] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[100] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1000] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1070] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1071] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 5,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[1090] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1100] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1101] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1102] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1105] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1106] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1109] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[1130] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1139] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[1170] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1180] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1190] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1200] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1201] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 5,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[1210] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1211] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1220] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1229] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[1230] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1240] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1241] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1250] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1260] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1280] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1281] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1282] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1283] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 4,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[1290] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1300] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1310] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1320] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1321] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1340] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1350] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1360] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1370] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1380] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1390] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1391] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1399] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[1400] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1410] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1430] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1440] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1441] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1442] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1445] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1446] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1449] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[1450] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1470] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1480] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[1490] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2020] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2021] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2029] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[2030] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2040] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2060] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2070] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2080] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2090] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2100] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2110] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2120] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2130] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2131] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2132] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2140] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2150] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2160] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2170] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2180] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2190] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2191] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2200] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2209] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[2210] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 2,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2230] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2239] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[2240] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2250] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2260] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2270] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 2,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2271] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2279] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[2280] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[2290] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3020] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3021] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3040] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3050] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3060] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3070] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3071] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3080] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3090] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3100] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3110] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3120] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3140] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3141] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3160] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3170] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3190] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3200] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3210] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3220] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3230] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[3250] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5010] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5019] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[5020] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 4,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[5021] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[5022] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[5030] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5110] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 4,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5140] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5150] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5160] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5180] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5200] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5210] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5220] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5221] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5222] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5223] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5225] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5226] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5227] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5229] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[5240] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5250] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5251] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5259] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 0,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[5260] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5270] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[5280] = { -- 
+		["ChrBndType"] = 0,
+		["AniBndType"] = 0,
+		["TexBndType"] = 0,
+		["BehBndType"] = 0,
+		["SndChrType"] = 0
+	},
+	[6000] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6010] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6020] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6030] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6040] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6050] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6060] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6070] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6080] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6081] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6089] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 1,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[6090] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6100] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6110] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6120] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6121] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 1,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6130] = { -- 
+		["ChrBndType"] = 1,
+		["AniBndType"] = 5,
+		["TexBndType"] = 1,
+		["BehBndType"] = 1,
+		["SndChrType"] = 1
+	},
+	[6200] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6201] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6210] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 4,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6211] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6230] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6231] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 5,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[6232] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 4,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6239] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 3,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	},
+	[6240] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6250] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6260] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6270] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6280] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6281] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6290] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6300] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6310] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6320] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6330] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6331] = { -- 
+		["ChrBndType"] = 3,
+		["AniBndType"] = 3,
+		["TexBndType"] = 3,
+		["BehBndType"] = 3,
+		["SndChrType"] = 3
+	},
+	[6339] = { -- 
+		["ChrBndType"] = 5,
+		["AniBndType"] = 5,
+		["TexBndType"] = 3,
+		["BehBndType"] = 5,
+		["SndChrType"] = 5
+	}
+}

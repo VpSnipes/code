@@ -1,0 +1,62 @@
+local WhiteCoolTimeParam = {
+	[1] = { -- 白サインレベル1
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[2] = { -- 白サインレベル2
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[3] = { -- 白サインレベル3
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[4] = { -- 白サインレベル4
+		["timeLimit0"] = 180,
+		["timeLimit1"] = 180,
+		["timeLimit2"] = 180,
+		["timeLimit3"] = 180
+	},
+	[5] = { -- 白サインレベル5
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[6] = { -- 白サインレベル6
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[7] = { -- 白サインレベル7
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[8] = { -- 白サインレベル8
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[9] = { -- 白サインレベル9
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	},
+	[10] = { -- 白サインレベル10
+		["timeLimit0"] = 360,
+		["timeLimit1"] = 360,
+		["timeLimit2"] = 360,
+		["timeLimit3"] = 360
+	}
+}

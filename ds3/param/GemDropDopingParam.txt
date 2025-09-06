@@ -1,0 +1,22 @@
+local GemDropDopingParam = {
+	[0] = { -- Nothing is absorbed. -- なにもおこらない
+		["rankMin"] = 0,
+		["rankMax"] = 0,
+		["normalDistributionAve"] = 0,
+		["normalDistributionSigma"] = 1,
+		["SlotTypeA"] = 1,
+		["SlotTypeB"] = 1,
+		["SlotTypeC"] = 1,
+		["SlotTypeD"] = 1,
+		["SlotTypeE"] = 1,
+		["SlotTypeF"] = 1,
+		["directionalIdRate_0"] = 1,
+		["directionalIdRate_1"] = 1,
+		["directionalIdRate_2"] = 1,
+		["directionalIdRate_3"] = 1,
+		["directionalIdRate_4"] = 1,
+		["directionalIdRate_5"] = 1,
+		["directionalIdRate_6"] = 1,
+		["directionalIdRate_7"] = 1
+	}
+}

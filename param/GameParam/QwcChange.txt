@@ -1,0 +1,122 @@
+local QwcChange = {
+	[0] = { -- テスト用
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[1] = { -- test1
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 20,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 10,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[2] = { -- test2
+		["pcAttrB"] = 30,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 20,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 10
+	},
+	[100] = { -- ゴースト化する
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 60,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[110] = { -- トゥルーデスする
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 30,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[200] = { -- マルチでホワイトゴーストを復活させる
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 10,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 60,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[210] = { -- マルチでホストを倒す
+		["pcAttrB"] = 80,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[220] = { -- マルチでホワイトゴーストを倒す
+		["pcAttrB"] = 80,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 30,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[230] = { -- マルチでブラックゴーストを倒す
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 80,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 60,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[80000] = { -- 賢者ロガーンにDSを渡す
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 30,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[80010] = { -- 魔女ユーリアにDSを渡す
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 40,
+		["pcAttrR"] = 0,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	},
+	[80020] = { -- 聖者ウルベインにDSを渡す
+		["pcAttrB"] = 0,
+		["pcAttrW"] = 0,
+		["pcAttrL"] = 0,
+		["pcAttrR"] = 40,
+		["areaAttrB"] = 0,
+		["areaAttrW"] = 0,
+		["areaAttrL"] = 0,
+		["areaAttrR"] = 0
+	}
+}
